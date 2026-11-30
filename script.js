@@ -187,6 +187,12 @@ function amazonProduct(product) {
   return product.affiliateUrl || `https://www.amazon.es/dp/${product.asin}`;
 }
 
+function camelHistoryLink(product) {
+  if (!product.asin) return '';
+  const url = `https://es.camelcamelcamel.com/product/${encodeURIComponent(product.asin)}`;
+  return `<a class="product-history-link" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Consultar el histórico de precios de ${product.name} en CamelCamelCamel">Ver histórico de precios <span aria-hidden="true">↗</span></a>`;
+}
+
 function productPhotoAlt(product) {
   const label = product.name;
   return `Imagen generada que representa ${label.toLowerCase()}`;
@@ -216,7 +222,7 @@ function renderProducts() {
   const visibleProducts = products.filter(product => currentFilter === 'Todos' || product.category === currentFilter);
   grid.innerHTML = visibleProducts.map((product, index) => `<article class="product-card" style="--delay:${index * 35}ms">
     <div class="product-art"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'width:100%;height:100%;object-fit:contain;object-position:center;padding:0;transform:none' : ''}" loading="lazy" decoding="async"></div>
-    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
+    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a>${camelHistoryLink(product)}</div>
   </article>`).join('');
 }
 
@@ -241,7 +247,7 @@ function renderComparison() {
   };
 
   comparisonOutput.className = 'comparison-results';
-  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
+  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a>${camelHistoryLink(product)}<button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
 }
 
 function renderPicker() {
