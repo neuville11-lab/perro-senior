@@ -14,6 +14,13 @@ const products = [
     source: 'Ficha de producto', sourceUrl: 'https://todopetshop.com/productos/bedsure-colchon-ortopedico-l', rank: 2
   },
   {
+    id: 'cozy-kiss-xl', name: 'Cama con bordes XL', imageNote: 'Imagen ilustrativa', category: 'Descanso', type: 'bed', asin: 'B0FR41X6JQ', image: 'assets/catalogo/cozy-kiss-xl.png', affiliateUrl: 'https://link.amazon/B08HH945S',
+    summary: 'Cama de formato XL con bordes elevados. Comprueba en Amazon las medidas, materiales y variante antes de elegir.',
+    ideal: 'Perros que suelen apoyar la cabeza en un borde y disponen de espacio suficiente para una cama XL.',
+    details: { 'Formato': 'XL (confirma las medidas exactas de la variante)', 'Diseño': 'Superficie de descanso con bordes elevados', 'A tener en cuenta': 'La imagen de Vida Perruna es ilustrativa; confirma la ficha, medidas, limpieza y acceso antes de comprar.' },
+    source: 'Ficha de Amazon', sourceUrl: 'https://link.amazon/B08HH945S', rank: 14
+  },
+  {
     id: 'trixie-ramp', name: 'Rampa telescópica', category: 'Movilidad', type: 'ramp', asin: 'B08B32YPQH', image: 'assets/catalogo/trixie-rampa.webp', affiliateUrl: 'https://link.amazon/B02ggguTT',
     summary: 'Rampa telescópica de aluminio y TPR para facilitar el acceso al coche. Medidas indicadas: 40 × 78–175 cm; 6,8 kg; hasta 90 kg.',
     ideal: 'Perros que pueden caminar por la rampa, pero necesitan evitar el salto al maletero.',
@@ -147,7 +154,7 @@ function renderProducts() {
   if (!grid) return;
   const visibleProducts = products.filter(product => currentFilter === 'Todos' || product.category === currentFilter);
   grid.innerHTML = visibleProducts.map((product, index) => `<article class="product-card" style="--delay:${index * 35}ms">
-    <div class="product-art"><img class="product-photo" src="${product.image}" alt="${product.name}" loading="lazy" decoding="async"></div>
+    <div class="product-art"><img class="product-photo" src="${product.image}" alt="${product.imageNote ? `${product.name} — ilustración` : product.name}" loading="lazy" decoding="async">${product.imageNote ? `<span class="product-image-note">${product.imageNote}</span>` : ""}</div>
     <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
   </article>`).join('');
 }
@@ -173,14 +180,14 @@ function renderComparison() {
   };
 
   comparisonOutput.className = 'comparison-results';
-  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${product.name}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
+  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${product.imageNote ? `${product.name} — ilustración` : product.name}" loading="lazy" decoding="async">${product.imageNote ? `<span class="product-image-note">${product.imageNote}</span>` : ""}${product.imageNote ? `<span class="product-image-note">${product.imageNote}</span>` : ""}</div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
 }
 
 function renderPicker() {
   comparisonPicker.innerHTML = products.map(product => {
     const isSelected = selectedProducts.has(product.id);
     const isFull = selectedProducts.size >= 4 && !isSelected;
-    return `<article class="picker-card ${isSelected ? 'is-selected' : ''}"><div class="picker-image art-${product.type}"><img class="product-photo" src="${product.image}" alt="${product.name}" loading="lazy" decoding="async"></div><div class="picker-info"><span class="table-category">${product.category}</span><b>${product.name}</b><button type="button" class="picker-action" data-picker-product="${product.id}" ${isFull ? 'disabled' : ''}>${isSelected ? 'Añadido ✓' : 'Añadir +'}</button></div></article>`;
+    return `<article class="picker-card ${isSelected ? 'is-selected' : ''}"><div class="picker-image art-${product.type}"><img class="product-photo" src="${product.image}" alt="${product.imageNote ? `${product.name} — ilustración` : product.name}" loading="lazy" decoding="async">${product.imageNote ? `<span class="product-image-note">${product.imageNote}</span>` : ""}${product.imageNote ? `<span class="product-image-note">${product.imageNote}</span>` : ""}</div><div class="picker-info"><span class="table-category">${product.category}</span><b>${product.name}</b><button type="button" class="picker-action" data-picker-product="${product.id}" ${isFull ? 'disabled' : ''}>${isSelected ? 'Añadido ✓' : 'Añadir +'}</button></div></article>`;
   }).join('');
 }
 
