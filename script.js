@@ -131,6 +131,27 @@ const products = [
     ideal: 'Perros que prefieren una superficie mullida y cálida para descansar.',
     details: { 'Medidas': '90 × 65 cm', 'Tipo': 'Manta autocalentable', 'Limpieza': 'Lavable; confirma las instrucciones de la ficha', 'A tener en cuenta': 'Comprueba el tamaño y los cuidados de la variante seleccionada.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B07S0g8yJ', rank: 19
+  },
+  {
+    id: 'alfombra-olfativa-petgens', name: 'Alfombra olfativa grande', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D5YBBL53', image: 'assets/catalogo/alfombra-olfativa-petgens.jpg', affiliateUrl: 'https://link.amazon/B09vBIZjT',
+    summary: 'Alfombra olfativa de 64,5 × 43 cm con nueve zonas para esconder comida o premios; plegable y lavable según la ficha consultada.',
+    ideal: 'Perros que pueden disfrutar buscando parte de su ración en casa, con una actividad tranquila y supervisada.',
+    details: { 'Medidas': '64,5 × 43 cm (según ficha)', 'Diseño': 'Nueve zonas de búsqueda', 'Limpieza': 'Lavable; confirma las instrucciones de la variante', 'Uso': 'Esconde parte de su ración diaria', 'A tener en cuenta': 'Supervisa el juego y retírala si el perro intenta morder o arrancar la tela.' },
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B09vBIZjT', rank: 20
+  },
+  {
+    id: 'juego-estrategia-trixie', name: 'Juego de estrategia para perros', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B076BMCMB1', image: 'assets/catalogo/juego-estrategia-trixie.jpg', affiliateUrl: 'https://link.amazon/B0a9gQYUx',
+    summary: 'Tablero de estrategia de 50 × 34 cm con compartimentos para esconder premios y varios niveles de dificultad indicados por la marca.',
+    ideal: 'Perros que disfrutan resolviendo juegos de olfato sencillos dentro de casa.',
+    details: { 'Medidas': '50 × 34 cm', 'Tipo': 'Tablero de estrategia', 'Dificultad': 'Varios niveles indicados por la marca', 'Uso': 'Esconde premios en los compartimentos', 'A tener en cuenta': 'Empieza con el nivel fácil y vigila que no mastique las piezas.' },
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0a9gQYUx', rank: 21
+  },
+  {
+    id: 'alfombra-olfativa-mxtimwan', name: 'Alfombra olfativa plegable', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D1Y1K3HZ', image: 'assets/catalogo/alfombra-olfativa-mxtimwan.jpg', affiliateUrl: 'https://link.amazon/B02fzFrJE',
+    summary: 'Alfombra de búsqueda con varias capas de tela, plegable y con un elemento sonoro según la ficha consultada.',
+    ideal: 'Perros que prefieren encontrar comida usando el hocico y toleran bien los juguetes con sonido.',
+    details: { 'Tipo': 'Alfombra olfativa plegable', 'Diseño': 'Varias capas y escondites', 'Limpieza': 'Consulta las instrucciones de lavado de la ficha', 'A tener en cuenta': 'El sonido puede no gustar a perros sensibles; supervisa el uso y retírala si la muerde.' },
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B02fzFrJE', rank: 22
   }
 ];
 
@@ -195,7 +216,7 @@ function renderProducts() {
   const visibleProducts = products.filter(product => currentFilter === 'Todos' || product.category === currentFilter);
   grid.innerHTML = visibleProducts.map((product, index) => `<article class="product-card" style="--delay:${index * 35}ms">
     <div class="product-art"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'width:100%;height:100%;object-fit:contain;object-position:center;padding:0;transform:none' : ''}" loading="lazy" decoding="async"></div>
-    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
+    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
   </article>`).join('');
 }
 
@@ -220,7 +241,7 @@ function renderComparison() {
   };
 
   comparisonOutput.className = 'comparison-results';
-  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
+  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
 }
 
 function renderPicker() {
@@ -349,4 +370,3 @@ loadAmazonPrices();
     touchTimer = setTimeout(reset, 1000);
   });
 })();
-
