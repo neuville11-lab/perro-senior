@@ -105,3 +105,14 @@
 .post-models p{margin:0 0 14px}
 @media(max-width:600px){.post-models{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.product-image-note{animation:none}}
+
+
+/* Fichas de producto con enlace de compra visible dentro de los artículos. */
+.post-affiliate-card{display:grid;grid-template-columns:minmax(150px,.72fr) minmax(0,1.28fr);gap:16px;align-items:center;margin:18px 0 24px;padding:14px;background:#fffefa;border:1px solid #e6e5dc;border-radius:4px}
+.post-affiliate-card>img{display:block;width:100%;height:132px;object-fit:contain;object-position:center;background:#f5f5f0;border-radius:3px}
+.post-affiliate-card>div>h3{margin:0 0 6px;font-size:16px}
+.post-affiliate-card>div>p{margin:0 0 12px;color:#727a70;font-size:12px;line-height:1.6}
+.post-affiliate-card .guide-amazon-link{display:flex;width:fit-content;max-width:100%;min-height:42px;justify-content:center;text-align:center;padding:11px 16px}
+.post-models .post-product-image{display:block;width:100%;height:148px;margin:0 0 12px;object-fit:contain;object-position:center;background:#f5f5f0;border-radius:3px}
+.post-models .guide-amazon-link{display:flex;width:100%;min-height:44px;justify-content:center;text-align:center;padding:12px 14px}
+@media(max-width:600px){.post-affiliate-card{grid-template-columns:1fr;gap:12px;padding:12px}.post-affiliate-card>img{height:170px}.post-affiliate-card .guide-amazon-link{width:100%}.post-models .post-product-image{height:180px}}
