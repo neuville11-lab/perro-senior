@@ -183,3 +183,9 @@
 .product-summary{margin:0;color:#73796f;font-size:12px;line-height:1.65;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:3.3em}
 .product-info{gap:12px}
 @media(max-width:650px){.product-grid{grid-template-columns:1fr;gap:14px}.product-art{aspect-ratio:2.1/1;min-height:0;max-height:none}.product-summary{-webkit-line-clamp:3;min-height:0}}
+
+
+/* La imagen editorial de esta cama tiene más margen que las fotos panorámicas; se recorta al mismo marco visual. */
+.product-art .product-photo[src*="cozy-kiss-xl.png"],
+.comparison-product-image .product-photo[src*="cozy-kiss-xl.png"],
+.picker-image .product-photo[src*="cozy-kiss-xl.png"]{object-fit:cover;object-position:center;padding:0}
