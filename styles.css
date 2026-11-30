@@ -173,7 +173,7 @@
 .product-button:hover{background:#1f3a2f}
 .product-art{background:#f0eee6!important}
 .article-art-photo{height:auto!important;aspect-ratio:3/2;display:block;background:#e8e7dc!important}
-.article-art-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.article-art-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 @media(max-width:760px){.product-art{height:210px}}
 
 
@@ -189,3 +189,6 @@
 .product-art .product-photo[src*="cozy-kiss-xl.png"],
 .comparison-product-image .product-photo[src*="cozy-kiss-xl.png"],
 .picker-image .product-photo[src*="cozy-kiss-xl.png"]{object-fit:cover;object-position:center;padding:0}
+
+.comparison-product-image .product-photo,.picker-image .product-photo{object-fit:cover;object-position:center;padding:0}
+
