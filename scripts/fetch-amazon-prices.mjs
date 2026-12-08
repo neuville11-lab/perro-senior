@@ -4,7 +4,8 @@ const outputPath = new URL('../prices.json', import.meta.url);
 const asins = [
   'B0BNLWVPHD', 'B0859YRVFG', 'B08B32YPQH', 'B008EX52NU',
   'B0B355XMH5', 'B003W5RRGU', 'B0009YUDTU',
-  'B0D5YBBL53', 'B076BMCMB1', 'B0D1Y1K3HZ'
+  'B0D5YBBL53', 'B076BMCMB1', 'B0D1Y1K3HZ',
+  'B0GWLN4QTP', 'B0C33986P9'
 ];
 
 function emptyPrices(asOf = new Date().toISOString()) {
@@ -64,3 +65,4 @@ async function main() {
 }
 
 await main();
+

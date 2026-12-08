@@ -36,6 +36,25 @@
 .post-disclaimer{margin-top:32px;background:#f5eee7;border-left-color:#c47a58}
 .post-disclaimer p{margin:0;color:#6d6d63;font-size:12px;line-height:1.8}
 .post-updated{margin-top:18px!important;color:#85897f!important;font-size:10px!important}
+.hygiene-motion{margin:26px 0;padding:23px;background:#edf1e9;border:1px solid #dfe5da;border-radius:5px;overflow:hidden}
+.hygiene-stack{display:grid;justify-items:center;gap:7px;max-width:440px;margin:auto}
+.hygiene-layer{width:min(100%,390px);min-height:48px;display:flex;align-items:center;gap:14px;padding:10px 15px;border-radius:5px;box-shadow:0 3px 0 #0000000c;animation:layer-arrive .7s both}
+.hygiene-layer span{font:700 10px var(--display);opacity:.65}.hygiene-layer b{font-size:12px}.grass-layer{background:#718b6c;color:white;animation-delay:.05s}.grid-layer{background:#d6dfd0;color:#445647;animation-delay:.22s}.base-layer{background:#bfcab8;color:#35483a;animation-delay:.39s}
+.hygiene-flow{height:25px;display:flex;gap:38px;align-items:center}.hygiene-flow i{width:7px;height:7px;border-radius:50%;background:#c38762;animation:drop-flow 1.4s ease-in infinite}.hygiene-flow i:nth-child(2){animation-delay:.3s}.hygiene-flow i:nth-child(3){animation-delay:.6s}
+.hygiene-motion figcaption,.tray-measure+figcaption{margin-top:15px;color:#7a8176;font-size:10px;line-height:1.6;text-align:center}
+.tray-measure{position:relative;max-width:490px;height:222px;margin:auto;padding:30px 44px 39px 57px}
+.measure-tray{height:100%;position:relative;display:grid;place-items:center;background:#39463b;border-radius:7px 7px 12px 12px;box-shadow:0 9px 0 #293a31;overflow:hidden;transform-origin:center;animation:tray-settle .75s both}
+.measure-grass{position:absolute;inset:8px 8px 13px;background:repeating-linear-gradient(135deg,#79956d 0 7px,#68855f 7px 14px);border-radius:4px;opacity:.95}
+.measure-dog{position:relative;z-index:1;width:47px;height:47px;display:grid;place-items:center;border-radius:50%;background:#fffaf0;color:#6b8066;font-size:23px;animation:paw-bob 2.6s ease-in-out infinite}
+.measure-callout{position:absolute;right:4px;bottom:0;color:#70806f;font-size:10px}
+.measure-line{position:absolute;display:flex;align-items:center;justify-content:space-between;color:#bb7958;font-size:10px;font-weight:700;letter-spacing:.04em}
+.measure-line i{display:block;width:6px;height:6px;border-radius:50%;background:#c07d5a}.measure-horizontal{top:3px;left:58px;right:44px}.measure-horizontal:before{content:"";position:absolute;left:5px;right:5px;top:3px;border-top:1px dashed #c07d5a;animation:measure-pulse 1.9s ease-in-out infinite}.measure-vertical{top:31px;bottom:39px;left:5px;writing-mode:vertical-rl;transform:rotate(180deg)}.measure-vertical:before{content:"";position:absolute;top:5px;bottom:5px;left:3px;border-left:1px dashed #c07d5a;animation:measure-pulse 1.9s ease-in-out infinite reverse}
+@keyframes layer-arrive{from{opacity:0;transform:translateY(-9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes drop-flow{0%{opacity:0;transform:translateY(-7px)}40%{opacity:1}100%{opacity:.15;transform:translateY(8px)}}
+@keyframes tray-settle{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+@keyframes paw-bob{0%,100%{transform:translateY(-4px)}50%{transform:translateY(5px)}}
+@keyframes measure-pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hygiene-layer,.hygiene-flow i,.measure-tray,.measure-dog,.measure-line:before{animation:none!important}}
 @media(max-width:760px){.post-hero{padding-top:32px}.post-hero h1{font-size:42px}.post-deck{font-size:13px}.post-cover img{aspect-ratio:16/9}.post-index{gap:6px}.post-index a{font-size:9px;padding:7px 9px}.post-layout{grid-template-columns:1fr;gap:14px;padding-top:18px}.post-toc{position:static;display:grid;grid-template-columns:1fr 1fr;gap:9px 13px}.post-toc .section-kicker{grid-column:1/-1}.post-content>p,.post-content section>p,.post-content li{font-size:13px}.post-product-section{padding:19px!important}}
 
 /* Forum experience post: compact, reduced-motion-aware route animation. */

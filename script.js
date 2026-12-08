@@ -98,35 +98,35 @@ const products = [
     source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B063HS57s', rank: 13
   },
   {
-    id: 'carrito-paseo-grande', name: 'Carrito de paseo para perros grandes', category: 'Movilidad', type: 'stroller', asin: 'B0G5MHH55P', image: 'assets/catalogo/carrito-paseo-perro-mayor.jpg', affiliateUrl: 'https://link.amazon/B0hrX2xbC',
+    id: 'carrito-paseo-grande', name: 'Carrito de paseo para perros grandes', category: 'Movilidad', type: 'stroller', asin: '', image: 'assets/catalogo/carrito-paseo-perro-mayor.jpg', affiliateUrl: 'https://link.amazon/B0hrX2xbC',
     summary: 'Carrito plegable para perros medianos y grandes. Comprueba el espacio interior, el límite de carga y las medidas del perro antes de elegir.',
     ideal: 'Perros que disfrutan de salir, pero pueden necesitar descansar durante paseos largos.',
     details: { 'Tipo': 'Carrito de paseo plegable', 'Tamaño': 'Para perros medianos y grandes; verifica las medidas interiores', 'Uso': 'Paseos y salidas', 'A tener en cuenta': 'Comprueba carga máxima, dimensiones, ruedas y accesos en la variante seleccionada.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0hrX2xbC', rank: 15
   },
   {
-    id: 'silla-ruedas-ajustable-xl', name: 'Silla de ruedas ajustable 2 ruedas XL', category: 'Movilidad', type: 'wheelchair', asin: 'B0DP21YFCJ', image: 'assets/catalogo/silla-ruedas-perro.jpg', affiliateUrl: 'https://link.amazon/B02yZ1cT1',
+    id: 'silla-ruedas-ajustable-xl', name: 'Silla de ruedas ajustable 2 ruedas XL', category: 'Movilidad', type: 'wheelchair', asin: '', image: 'assets/catalogo/silla-ruedas-perro.jpg', affiliateUrl: 'https://link.amazon/B02yZ1cT1',
     summary: 'Silla plegable de dos ruedas con apoyo trasero ajustable. Revisa las medidas y la compatibilidad con el perro antes de comprar.',
     ideal: 'Perros que necesitan apoyo en la parte trasera, con valoración previa de su veterinario.',
     details: { 'Tipo': 'Silla de ruedas para mascotas', 'Ruedas': '2', 'Talla': 'XL (según el título de la ficha compartida)', 'Ajuste': 'Ajustable y plegable', 'A tener en cuenta': 'Confirma medidas, peso admitido y ajuste; consulta al veterinario para valorar su uso.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B02yZ1cT1', rank: 16
   },
   {
-    id: 'alfombra-antideslizante-fcsdetail', name: 'Alfombra antideslizante absorbente', category: 'Movilidad', type: 'mat', asin: 'B0BZCSJB78', image: 'assets/catalogo/alfombra-antideslizante-fcsdetail.jpg', affiliateUrl: 'https://link.amazon/B0fQZMszr',
+    id: 'alfombra-antideslizante-fcsdetail', name: 'Alfombra antideslizante absorbente', category: 'Movilidad', type: 'mat', asin: '', image: 'assets/catalogo/alfombra-antideslizante-fcsdetail.jpg', affiliateUrl: 'https://link.amazon/B0fQZMszr',
     summary: 'Felpudo de microfibra absorbente y lavable a máquina para la entrada, la puerta o el pasillo.',
     ideal: 'Hogares que buscan una superficie con agarre en una zona de paso habitual del perro.',
     details: { 'Material': 'Microfibra absorbente', 'Limpieza': 'Lavable en lavadora según la ficha compartida', 'Uso': 'Entrada, puerta y pasillo', 'A tener en cuenta': 'Comprueba medidas y que la base se agarre bien al tipo de suelo de casa.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0fQZMszr', rank: 17
   },
   {
-    id: 'petproved-lima-unas', name: 'Lima eléctrica silenciosa para uñas', category: 'Higiene', type: 'nail-grinder', asin: 'B0C2CRCVW7', image: 'assets/catalogo/lima-unas-petproved.jpg', affiliateUrl: 'https://link.amazon/B09HyTt2x',
+    id: 'petproved-lima-unas', name: 'Lima eléctrica silenciosa para uñas', category: 'Higiene', type: 'nail-grinder', asin: '', image: 'assets/catalogo/lima-unas-petproved.jpg', affiliateUrl: 'https://link.amazon/B09HyTt2x',
     summary: 'Lima eléctrica recargable de bajo ruido para el cuidado de las uñas. Introduce el aparato poco a poco si el perro es sensible al sonido o la vibración.',
     ideal: 'Personas que prefieren limar las uñas de forma gradual y pueden hacerlo sin estresar al perro.',
     details: { 'Tipo': 'Lima eléctrica para uñas', 'Color': 'Púrpura', 'Uso': 'Limado gradual', 'A tener en cuenta': 'Sigue las instrucciones del fabricante y detente si el perro muestra incomodidad.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B09HyTt2x', rank: 18
   },
   {
-    id: 'feandrea-manta-autocalentable', name: 'Manta autocalentable lavable 90 × 65 cm', category: 'Descanso', type: 'blanket', asin: 'B0C4GJK6F5', image: 'assets/catalogo/manta-feandrea-autocalentable.jpg', affiliateUrl: 'https://link.amazon/B07S0g8yJ',
+    id: 'feandrea-manta-autocalentable', name: 'Manta autocalentable lavable 90 × 65 cm', category: 'Descanso', type: 'blanket', asin: '', image: 'assets/catalogo/manta-feandrea-autocalentable.jpg', affiliateUrl: 'https://link.amazon/B07S0g8yJ',
     summary: 'Manta lavable de 90 × 65 cm para perros y gatos, pensada para conservar parte del calor corporal sin conexión eléctrica.',
     ideal: 'Perros que prefieren una superficie mullida y cálida para descansar.',
     details: { 'Medidas': '90 × 65 cm', 'Tipo': 'Manta autocalentable', 'Limpieza': 'Lavable; confirma las instrucciones de la ficha', 'A tener en cuenta': 'Comprueba el tamaño y los cuidados de la variante seleccionada.' },
@@ -152,6 +152,20 @@ const products = [
     ideal: 'Perros que prefieren encontrar comida usando el hocico y toleran bien los juguetes con sonido.',
     details: { 'Tipo': 'Alfombra olfativa plegable', 'Diseño': 'Varias capas y escondites', 'Limpieza': 'Consulta las instrucciones de lavado de la ficha', 'A tener en cuenta': 'El sonido puede no gustar a perros sensibles; supervisa el uso y retírala si la muerde.' },
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B02fzFrJE', rank: 22
+  },
+  {
+    id: 'pawhut-bandeja-cesped', name: 'Bandeja sanitaria con césped 76 × 50,5 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0GWLN4QTP', image: 'assets/catalogo/pawhut-bandeja-escena-ia.jpg', affiliateUrl: 'https://link.amazon/B06dmcMUs',
+    summary: 'Bandeja de tres capas con césped artificial, rejilla de drenaje y base recogedora. La ficha indica 76 × 50,5 × 3,5 cm; confirma la variante antes de comprar.',
+    ideal: 'Hogares que necesitan una zona interior o de balcón para las necesidades del perro; es un complemento, no un sustituto de los paseos.',
+    details: { 'Formato': 'Bandeja sanitaria de tres capas', 'Medidas indicadas': '76 × 50,5 × 3,5 cm', 'Superficie': 'Césped artificial', 'Drenaje': 'Rejilla y base recogedora', 'Uso': 'Interior o exterior protegido; confirmar variante', 'A tener en cuenta': 'Enseñanza gradual y limpieza frecuente. Si aparecen cambios de continencia, consulta al veterinario.' },
+    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://link.amazon/B06dmcMUs', rank: 23
+  },
+  {
+    id: 'embellbatt-bandeja-cesped', name: 'Bandeja sanitaria amplia con césped 60 × 90 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0C33986P9', image: 'assets/catalogo/embellbatt-bandeja-escena-ia.jpg', affiliateUrl: 'https://link.amazon/B0eutMduA',
+    summary: 'Sistema amplio de césped artificial con bandeja y capas de drenaje reutilizables. La ficha indica aproximadamente 60 × 90 cm; comprueba el contenido exacto y el montaje de la variante.',
+    ideal: 'Perros que necesitan más superficie y hogares con espacio para colocar y limpiar una bandeja grande.',
+    details: { 'Formato': 'Bandeja amplia con césped artificial y capas de drenaje', 'Medidas indicadas': 'Aproximadamente 60 × 90 cm', 'Peso indicado': 'Aproximadamente 2,5 kg', 'Uso': 'Interior o exterior; confirma las condiciones de la variante', 'A tener en cuenta': 'Requiere espacio y rutina de limpieza. No sustituye paseos; consulta al veterinario ante cambios de continencia.' },
+    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://link.amazon/B0eutMduA', rank: 24
   }
 ];
 
@@ -187,12 +201,6 @@ function amazonProduct(product) {
   return product.affiliateUrl || `https://www.amazon.es/dp/${product.asin}`;
 }
 
-function camelHistoryLink(product) {
-  if (!product.asin) return '';
-  const url = `https://es.camelcamelcamel.com/product/${encodeURIComponent(product.asin)}`;
-  return `<a class="product-history-link" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Consultar el histórico de precios de ${product.name} en CamelCamelCamel">Ver histórico de precios <span aria-hidden="true">↗</span></a>`;
-}
-
 function productPhotoAlt(product) {
   const label = product.name;
   return `Imagen generada que representa ${label.toLowerCase()}`;
@@ -221,8 +229,8 @@ function renderProducts() {
   if (!grid) return;
   const visibleProducts = products.filter(product => currentFilter === 'Todos' || product.category === currentFilter);
   grid.innerHTML = visibleProducts.map((product, index) => `<article class="product-card" style="--delay:${index * 35}ms">
-    <div class="product-art"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'width:100%;height:100%;object-fit:contain;object-position:center;padding:0;transform:none' : ''}" loading="lazy" decoding="async"></div>
-    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a>${camelHistoryLink(product)}</div>
+    <div class="product-art"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${['pawhut-bandeja-cesped','embellbatt-bandeja-cesped'].includes(product.id) ? 'object-fit:cover;object-position:center;padding:0' : product.id === 'cozy-kiss-xl' ? 'width:100%;height:100%;object-fit:contain;object-position:center;padding:0;transform:none' : ''}" loading="lazy" decoding="async"></div>
+    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
   </article>`).join('');
 }
 
@@ -247,14 +255,14 @@ function renderComparison() {
   };
 
   comparisonOutput.className = 'comparison-results';
-  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a>${camelHistoryLink(product)}<button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
+  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
 }
 
 function renderPicker() {
   comparisonPicker.innerHTML = products.map(product => {
     const isSelected = selectedProducts.has(product.id);
     const isFull = selectedProducts.size >= 4 && !isSelected;
-    return `<article class="picker-card ${isSelected ? 'is-selected' : ''}"><div class="picker-image art-${product.type}"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="picker-info"><span class="table-category">${product.category}</span><b>${product.name}</b><button type="button" class="picker-action" data-picker-product="${product.id}" ${isFull ? 'disabled' : ''}>${isSelected ? 'Añadido ✓' : 'Añadir +'}</button></div></article>`;
+    return `<article class="picker-card ${isSelected ? 'is-selected' : ''}"><div class="picker-image art-${product.type}"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${['pawhut-bandeja-cesped','embellbatt-bandeja-cesped'].includes(product.id) ? 'object-fit:cover;object-position:center;padding:0' : product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="picker-info"><span class="table-category">${product.category}</span><b>${product.name}</b><button type="button" class="picker-action" data-picker-product="${product.id}" ${isFull ? 'disabled' : ''}>${isSelected ? 'Añadido ✓' : 'Añadir +'}</button></div></article>`;
   }).join('');
 }
 
@@ -376,3 +384,5 @@ loadAmazonPrices();
     touchTimer = setTimeout(reset, 1000);
   });
 })();
+
+
