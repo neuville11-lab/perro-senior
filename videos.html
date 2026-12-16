@@ -25,23 +25,37 @@
     @media(max-width:600px){.cards{grid-template-columns:1fr;gap:11px}.card{grid-template-columns:minmax(74px,25%) 1fr;grid-template-rows:1fr}.media{height:100%;aspect-ratio:auto;min-height:118px}.card-body{padding:10px 11px 11px}.blurb{font-size:.83rem;margin-bottom:6px}.cta{font-size:.82rem}}
     @media(prefers-reduced-motion:reduce){.card{transition:none}}
 
-    .directory{margin-top:30px;border-top:1px solid var(--line);padding-top:23px}
-    .directory-intro h2{margin:0;font-size:clamp(1.55rem,4vw,2.4rem);letter-spacing:-.05em;line-height:1.13}
-    .directory-intro p:last-child{margin:6px 0 0;color:var(--muted)}
-    .categories{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}
-    .categories a{display:inline-flex;align-items:center;min-height:44px;background:var(--sage);border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--accent);font-weight:750;font-size:.81rem;text-decoration:none}
-    .categories a:hover{border-color:var(--accent)}
-    .type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
-    .type{min-width:0;padding:13px 15px 3px;border:1px solid var(--line);border-radius:13px;background:var(--paper);scroll-margin-top:12px}
-    .type:target{border-color:var(--accent)}
-    .type h3{margin:0;font-size:1.17rem;letter-spacing:-.025em}
-    .type p{margin:0 0 4px;font-size:.84rem;color:var(--muted)}
-    .type ul{list-style:none;padding:0;margin:0}
-    .type li:not(:first-child){border-top:1px solid var(--line)}
-    .type a{display:flex;justify-content:space-between;align-items:center;min-height:44px;gap:8px;font-size:.9rem;font-weight:650;text-decoration:none;padding-block:6px}
-    .type a:hover > span{text-decoration:underline}
-    .type a small{white-space:nowrap;color:var(--accent);font-weight:750;font-size:.74rem}
-    @media(max-width:600px){.type-grid{grid-template-columns:1fr}}
+    .category-detail{display:none;scroll-margin-top:12px}
+    .category-detail:target{display:block}
+    .category-detail:target ~ .overview{display:none}
+    .category-detail:focus{outline:none}
+    .cover-grid,.product-grid{display:grid;list-style:none;padding:0;margin:0;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .cover-grid a{height:100%;display:flex;flex-direction:column;background:var(--paper);overflow:hidden;border-radius:16px;border:1px solid var(--line);text-decoration:none;box-shadow:0 3px 12px #24392e09}
+    .cover-grid a:hover{border-color:var(--accent)}
+    .cover-grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--sage)}
+    .cover-copy{padding:10px 12px 12px;flex:1}
+    .cover-copy strong{display:block;font-size:clamp(1.05rem,2.4vw,1.35rem);letter-spacing:-.035em;line-height:1.13}
+    .cover-copy small{color:var(--muted);font-size:.77rem;display:block;margin-top:3px}
+    .cover-open{color:var(--accent);font-weight:780;font-size:.81rem;display:block;margin-top:6px}
+    .cover-grid a:hover .cover-open{text-decoration:underline}
+    .shorts{padding-top:22px;border-top:1px solid var(--line);margin-top:24px}
+    .shorts h2.section-title{margin:0 0 11px;font-size:clamp(1.4rem,3vw,2rem);line-height:1.14;letter-spacing:-.045em}
+    .back{display:inline-flex;align-items:center;min-height:44px;font-weight:750;color:var(--accent);text-decoration:none;margin:-8px 0 6px}
+    .back:hover{text-decoration:underline}
+    .disclosure{font-size:.79rem;color:var(--muted);background:var(--sage);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 15px}
+    .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+    .product-list-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+    .product-list-card article{display:grid;grid-template-columns:minmax(80px,29%) minmax(0,1fr);height:100%}
+    .product-list-card img{width:100%;height:100%;min-height:134px;object-fit:cover;background:var(--sage)}
+    .product-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:11px 12px 8px}
+    .product-copy h2{margin:0 0 4px;font-size:1.05rem;line-height:1.22;letter-spacing:-.022em}
+    .product-copy p{margin:0 0 6px;color:var(--muted);font-size:.81rem;line-height:1.4}
+    .product-copy .no-guide{font-size:.73rem}
+    .actions{margin-top:auto;display:flex;align-items:center;gap:5px 10px;flex-wrap:wrap}
+    .actions a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:.8rem;font-weight:750}
+    .actions .guide{padding:0 9px;border-radius:8px;background:var(--accent);color:white;text-decoration:none}
+    .actions .guide:hover{text-decoration:underline}
+    @media(max-width:700px){.cover-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.product-grid{grid-template-columns:1fr;gap:9px}.cover-copy{padding:9px}.cover-copy small{font-size:.73rem}.cover-open{margin-top:4px}}
   </style>
 </head>
 <body>
@@ -52,16 +66,413 @@
     </div>
   </header>
   <main class="frame">
-    <header class="hero">
-      <p class="kicker">Vida Perruna · Shorts</p>
-      <h1>Guías de los vídeos</h1>
-      <p>¿Vienes de YouTube? Toca el tema del vídeo que acabas de ver.</p>
-    </header>
+    <section class="category-detail" id="descanso" tabindex="-1" aria-labelledby="heading-descanso">
+      <a class="back" href="#por-tipo">← Volver a los apartados</a>
+      <header class="hero"><p class="kicker">Vida Perruna · Productos</p><h1 id="heading-descanso">Descanso</h1><p>Camas, colchones y mantas.  4 productos.</p></header>
+      <p class="disclosure">Los enlaces a Amazon son de afiliado. Podemos recibir una comisión sin coste extra para ti. Las imágenes son ilustrativas; confirma el modelo y la variante en la tienda.</p>
+      <ul class="product-grid">
+        <li class="product-list-card" data-product="eheyciga-xl">
+          <article>
+            <img src="assets/catalogo/eheyciga-xl.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Cama ortopédica XL</h2>
+              <p>Cama tipo sofá de 112 × 81 cm con núcleo de espuma reversible y funda extraíble.</p>
+              
+              <div class="actions">
+                <a class="guide" href="cama-con-bordes-o-colchon-plano-perro-mayor.html" aria-label="Leer artículo relacionado: Cama ortopédica XL">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0dwsSzKx" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Cama ortopédica XL (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="bedsure-l">
+          <article>
+            <img src="assets/catalogo/bedsure-colchon-l.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Colchón ortopédico L</h2>
+              <p>Colchón de espuma con superficie de tipo huevera, funda extraíble y base antideslizante.</p>
+              
+              <div class="actions">
+                <a class="guide" href="cama-con-bordes-o-colchon-plano-perro-mayor.html" aria-label="Leer artículo relacionado: Colchón ortopédico L">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0dKBUHLx" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Colchón ortopédico L (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="cozy-kiss-xl">
+          <article>
+            <img src="assets/catalogo/cozy-kiss-xl-wide.png" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Cama con bordes XL</h2>
+              <p>Cama de formato XL con bordes elevados. Comprueba en Amazon las medidas, materiales y variante antes de elegir.</p>
+              
+              <div class="actions">
+                <a class="guide" href="cama-con-bordes-o-colchon-plano-perro-mayor.html" aria-label="Leer artículo relacionado: Cama con bordes XL">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B08HH945S" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Cama con bordes XL (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="feandrea-manta-autocalentable">
+          <article>
+            <img src="assets/catalogo/manta-feandrea-autocalentable.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Manta autocalentable lavable 90 × 65 cm</h2>
+              <p>Manta lavable de 90 × 65 cm para perros y gatos, pensada para conservar parte del calor corporal sin conexión eléctrica.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B07S0g8yJ" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Manta autocalentable lavable 90 × 65 cm (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="category-detail" id="movilidad" tabindex="-1" aria-labelledby="heading-movilidad">
+      <a class="back" href="#por-tipo">← Volver a los apartados</a>
+      <header class="hero"><p class="kicker">Vida Perruna · Productos</p><h1 id="heading-movilidad">Movilidad</h1><p>Rampas, escaleras, arneses y más.  10 productos.</p></header>
+      <p class="disclosure">Los enlaces a Amazon son de afiliado. Podemos recibir una comisión sin coste extra para ti. Las imágenes son ilustrativas; confirma el modelo y la variante en la tienda.</p>
+      <ul class="product-grid">
+        <li class="product-list-card" data-product="trixie-ramp">
+          <article>
+            <img src="assets/catalogo/trixie-rampa.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Rampa telescópica</h2>
+              <p>Rampa telescópica de aluminio y TPR para facilitar el acceso al coche. Medidas indicadas: 40 × 78–175 cm; 6,8 kg; hasta 90 kg.</p>
+              
+              <div class="actions">
+                <a class="guide" href="rampa-coche-peso-perro.html" aria-label="Leer artículo relacionado: Rampa telescópica">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B02ggguTT" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Rampa telescópica (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="petsafe-carelift">
+          <article>
+            <img src="assets/catalogo/petsafe-carelift.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Arnés de soporte integral</h2>
+              <p>Arnés de soporte de cuerpo completo con asas y correa de hombro en tallas compatibles.</p>
+              
+              <div class="actions">
+                <a class="guide" href="movilidad-perro-mayor.html" aria-label="Leer artículo relacionado: Arnés de soporte integral">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0863CufK" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Arnés de soporte integral (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="ruffwear-webmaster">
+          <article>
+            <img src="assets/catalogo/ruffwear-web-master.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Arnés con asa de apoyo</h2>
+              <p>Arnés ajustable con asa dorsal reforzada y varios puntos de sujeción.</p>
+              
+              <div class="actions">
+                <a class="guide" href="movilidad-perro-mayor.html" aria-label="Leer artículo relacionado: Arnés con asa de apoyo">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0dSLrnfv" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Arnés con asa de apoyo (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="feandrea-escalera-espuma">
+          <article>
+            <img src="assets/catalogo/feandrea-escalera-espuma.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Escalera de espuma</h2>
+              <p>Escalera acolchada para sofá o cama, con funda extraíble y base antideslizante. Confirma la altura y la variante antes de elegir.</p>
+              
+              <div class="actions">
+                <a class="guide" href="escalera-perro-mayor-sofa.html" aria-label="Leer artículo relacionado: Escalera de espuma">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/A066UzRe0" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Escalera de espuma (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="trixie-escalera-plegable">
+          <article>
+            <img src="assets/catalogo/trixie-escalera-plegable.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Escalera plegable de 3 peldaños</h2>
+              <p>Escalera rígida plegable de tres peldaños con superficie antideslizante. Comprueba medidas, carga máxima y compatibilidad.</p>
+              
+              <div class="actions">
+                <a class="guide" href="rampa-perro-subir-cama.html" aria-label="Leer artículo relacionado: Escalera plegable de 3 peldaños">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B01OPw0qj" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Escalera plegable de 3 peldaños (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="genia-soporte-trasero">
+          <article>
+            <img src="assets/catalogo/genia-soporte-trasero.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Arnés de soporte trasero talla L</h2>
+              <p>Soporte para ayudar a sostener la parte trasera del perro; la variante del catálogo corresponde a la talla L.</p>
+              
+              <div class="actions">
+                <a class="guide" href="arnes-soporte-patas-traseras-perro.html" aria-label="Leer artículo relacionado: Arnés de soporte trasero talla L">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0eZEVLBa" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Arnés de soporte trasero talla L (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="calcetines-antideslizantes">
+          <article>
+            <img src="assets/catalogo/calcetines-antideslizantes.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Calcetines antideslizantes</h2>
+              <p>Calcetines con agarre en la suela y correas de ajuste. Revisa la tabla de tallas; algunos perros no los toleran.</p>
+              
+              <div class="actions">
+                <a class="guide" href="perro-mayor-resbala-suelo.html" aria-label="Leer artículo relacionado: Calcetines antideslizantes">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0hE9lnxE" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Calcetines antideslizantes (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="carrito-paseo-grande">
+          <article>
+            <img src="assets/catalogo/carrito-paseo-perro-mayor.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Carrito de paseo para perros grandes</h2>
+              <p>Carrito plegable para perros medianos y grandes. Comprueba el espacio interior, el límite de carga y las medidas del perro antes de elegir.</p>
+              
+              <div class="actions">
+                <a class="guide" href="carrito-o-silla-de-ruedas-perro-mayor.html" aria-label="Leer artículo relacionado: Carrito de paseo para perros grandes">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0hrX2xbC" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Carrito de paseo para perros grandes (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="silla-ruedas-ajustable-xl">
+          <article>
+            <img src="assets/catalogo/silla-ruedas-perro.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Silla de ruedas ajustable 2 ruedas XL</h2>
+              <p>Silla plegable de dos ruedas con apoyo trasero ajustable. Revisa las medidas y la compatibilidad con el perro antes de comprar.</p>
+              
+              <div class="actions">
+                <a class="guide" href="carrito-o-silla-de-ruedas-perro-mayor.html" aria-label="Leer artículo relacionado: Silla de ruedas ajustable 2 ruedas XL">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B02yZ1cT1" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Silla de ruedas ajustable 2 ruedas XL (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="alfombra-antideslizante-fcsdetail">
+          <article>
+            <img src="assets/catalogo/alfombra-antideslizante-fcsdetail.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Alfombra antideslizante absorbente</h2>
+              <p>Felpudo de microfibra absorbente y lavable a máquina para la entrada, la puerta o el pasillo.</p>
+              
+              <div class="actions">
+                <a class="guide" href="perro-mayor-resbala-suelo.html" aria-label="Leer artículo relacionado: Alfombra antideslizante absorbente">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0fQZMszr" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Alfombra antideslizante absorbente (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="category-detail" id="higiene" tabindex="-1" aria-labelledby="heading-higiene">
+      <a class="back" href="#por-tipo">← Volver a los apartados</a>
+      <header class="hero"><p class="kicker">Vida Perruna · Productos</p><h1 id="heading-higiene">Higiene</h1><p>Bandejas, absorbentes y cuidado de uñas.  6 productos.</p></header>
+      <p class="disclosure">Los enlaces a Amazon son de afiliado. Podemos recibir una comisión sin coste extra para ti. Las imágenes son ilustrativas; confirma el modelo y la variante en la tienda.</p>
+      <ul class="product-grid">
+        <li class="product-list-card" data-product="simple-solution-diaper">
+          <article>
+            <img src="assets/catalogo/simple-solution-panal.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Pañal lavable para perras</h2>
+              <p>Pañal reutilizable para perras con forro absorbente y ajuste regulable.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B03GmTIAi" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Pañal lavable para perras (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="empapador-lavable">
+          <article>
+            <img src="assets/catalogo/empapador-lavable.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Empapador lavable antideslizante</h2>
+              <p>Protector reutilizable y lavable para cama, transportín o zona de descanso. Comprueba medidas, absorción y base antideslizante.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B0gviHm4c" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Empapador lavable antideslizante (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="faja-lavable-macho">
+          <article>
+            <img src="assets/catalogo/faja-lavable-macho.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Faja lavable para perro macho</h2>
+              <p>Banda absorbente reutilizable para perros machos. Comprueba el contorno, el ajuste y las instrucciones de lavado.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B063HS57s" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Faja lavable para perro macho (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="petproved-lima-unas">
+          <article>
+            <img src="assets/catalogo/lima-unas-petproved.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Lima eléctrica silenciosa para uñas</h2>
+              <p>Lima eléctrica recargable de bajo ruido para el cuidado de las uñas. Introduce el aparato poco a poco si el perro es sensible al sonido o la vibración.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B09HyTt2x" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Lima eléctrica silenciosa para uñas (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="pawhut-bandeja-cesped">
+          <article>
+            <img src="assets/catalogo/pawhut-bandeja-escena-ia.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Bandeja sanitaria con césped 76 × 50,5 cm</h2>
+              <p>Bandeja de tres capas con césped artificial, rejilla de drenaje y base recogedora. La ficha indica 76 × 50,5 × 3,5 cm; confirma la variante antes de comprar.</p>
+              
+              <div class="actions">
+                <a class="guide" href="bandeja-sanitaria-pawhut-perros.html" aria-label="Leer artículo relacionado: Bandeja sanitaria con césped 76 × 50,5 cm">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B06dmcMUs" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Bandeja sanitaria con césped 76 × 50,5 cm (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="embellbatt-bandeja-cesped">
+          <article>
+            <img src="assets/catalogo/embellbatt-bandeja-escena-ia.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Bandeja sanitaria amplia con césped 60 × 90 cm</h2>
+              <p>Sistema amplio de césped artificial con bandeja y capas de drenaje reutilizables. La ficha indica aproximadamente 60 × 90 cm; comprueba el contenido exacto y el montaje de la variante.</p>
+              
+              <div class="actions">
+                <a class="guide" href="bandeja-cesped-embellbatt-perros.html" aria-label="Leer artículo relacionado: Bandeja sanitaria amplia con césped 60 × 90 cm">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0eutMduA" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Bandeja sanitaria amplia con césped 60 × 90 cm (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="category-detail" id="enriquecimiento" tabindex="-1" aria-labelledby="heading-enriquecimiento">
+      <a class="back" href="#por-tipo">← Volver a los apartados</a>
+      <header class="hero"><p class="kicker">Vida Perruna · Productos</p><h1 id="heading-enriquecimiento">Olfato y juego</h1><p>Alfombras y tableros de estrategia.  3 productos.</p></header>
+      <p class="disclosure">Los enlaces a Amazon son de afiliado. Podemos recibir una comisión sin coste extra para ti. Las imágenes son ilustrativas; confirma el modelo y la variante en la tienda.</p>
+      <ul class="product-grid">
+        <li class="product-list-card" data-product="alfombra-olfativa-petgens">
+          <article>
+            <img src="assets/catalogo/alfombra-olfativa-petgens.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Alfombra olfativa grande</h2>
+              <p>Alfombra olfativa de 64,5 × 43 cm con nueve zonas para esconder comida o premios; plegable y lavable según la ficha consultada.</p>
+              
+              <div class="actions">
+                <a class="guide" href="alfombra-olfativa-perro-mayor.html" aria-label="Leer artículo relacionado: Alfombra olfativa grande">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B09vBIZjT" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Alfombra olfativa grande (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="juego-estrategia-trixie">
+          <article>
+            <img src="assets/catalogo/juego-estrategia-trixie.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Juego de estrategia para perros</h2>
+              <p>Tablero de estrategia de 50 × 34 cm con compartimentos para esconder premios y varios niveles de dificultad indicados por la marca.</p>
+              
+              <div class="actions">
+                <a class="guide" href="juego-estrategia-perro-mayor.html" aria-label="Leer artículo relacionado: Juego de estrategia para perros">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B0a9gQYUx" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Juego de estrategia para perros (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="product-list-card" data-product="alfombra-olfativa-mxtimwan">
+          <article>
+            <img src="assets/catalogo/alfombra-olfativa-mxtimwan.jpg" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Alfombra olfativa plegable</h2>
+              <p>Alfombra de búsqueda con varias capas de tela, plegable y con un elemento sonoro según la ficha consultada.</p>
+              
+              <div class="actions">
+                <a class="guide" href="alfombra-olfativa-perro-mayor.html" aria-label="Leer artículo relacionado: Alfombra olfativa plegable">Leer artículo <span aria-hidden="true">&nbsp;→</span></a>
+                <a href="https://link.amazon/B02fzFrJE" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Alfombra olfativa plegable (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="category-detail" id="articulaciones" tabindex="-1" aria-labelledby="heading-articulaciones">
+      <a class="back" href="#por-tipo">← Volver a los apartados</a>
+      <header class="hero"><p class="kicker">Vida Perruna · Productos</p><h1 id="heading-articulaciones">Articulaciones</h1><p>Complementos articulares. 1 producto.</p></header>
+      <p class="disclosure">Los enlaces a Amazon son de afiliado. Podemos recibir una comisión sin coste extra para ti. Las imágenes son ilustrativas; confirma el modelo y la variante en la tienda.</p>
+      <ul class="product-grid">
+        <li class="product-list-card" data-product="yumove-senior">
+          <article>
+            <img src="assets/catalogo/yumove-articulaciones.webp" alt="" width="140" height="140" loading="lazy" decoding="async">
+            <div class="product-copy">
+              <h2>Complemento articular para perros mayores</h2>
+              <p>Consulta al veterinario antes de añadir un complemento. Comprueba los ingredientes y la variante en la etiqueta.</p>
+              <p class="no-guide">Sin artículo específico por ahora.</p>
+              <div class="actions">
+                
+                <a href="https://link.amazon/B0cZSXgiZ" rel="sponsored nofollow noopener noreferrer" aria-label="Ver en Amazon: Complemento articular para perros mayores (afiliado)">Ver en Amazon <span aria-hidden="true">&nbsp;↗</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <div class="overview">
+      <header class="hero" id="por-tipo">
+        <p class="kicker">Vida Perruna · Guías y productos</p>
+        <h1>Encuentra lo que buscas</h1>
+        <p>Entra en un apartado para ver sus productos y los artículos relacionados.</p>
+      </header>
+      <ul class="cover-grid" aria-label="Apartados de productos">
+        <li><a href="#descanso" aria-label="Abrir Descanso, 4 productos">
+          <img src="assets/catalogo/eheyciga-xl.webp" alt="" width="320" height="180" decoding="async">
+          <div class="cover-copy"><strong>Descanso</strong><small>Camas, colchones y mantas</small><span class="cover-open">Ver 4 productos <span aria-hidden="true">→</span></span></div>
+        </a></li>
+        <li><a href="#movilidad" aria-label="Abrir Movilidad, 10 productos">
+          <img src="assets/catalogo/trixie-rampa.webp" alt="" width="320" height="180" decoding="async">
+          <div class="cover-copy"><strong>Movilidad</strong><small>Rampas, escaleras, arneses y más</small><span class="cover-open">Ver 10 productos <span aria-hidden="true">→</span></span></div>
+        </a></li>
+        <li><a href="#higiene" aria-label="Abrir Higiene, 6 productos">
+          <img src="assets/catalogo/pawhut-bandeja-escena-ia.jpg" alt="" width="320" height="180" decoding="async">
+          <div class="cover-copy"><strong>Higiene</strong><small>Bandejas, absorbentes y cuidado de uñas</small><span class="cover-open">Ver 6 productos <span aria-hidden="true">→</span></span></div>
+        </a></li>
+        <li><a href="#enriquecimiento" aria-label="Abrir Olfato y juego, 3 productos">
+          <img src="assets/catalogo/alfombra-olfativa-petgens.jpg" alt="" width="320" height="180" decoding="async">
+          <div class="cover-copy"><strong>Olfato y juego</strong><small>Alfombras y tableros de estrategia</small><span class="cover-open">Ver 3 productos <span aria-hidden="true">→</span></span></div>
+        </a></li>
+        <li><a href="#articulaciones" aria-label="Abrir Articulaciones, 1 producto">
+          <img src="assets/catalogo/yumove-articulaciones.webp" alt="" width="320" height="180" decoding="async">
+          <div class="cover-copy"><strong>Articulaciones</strong><small>Complementos articulares</small><span class="cover-open">Ver 1 producto <span aria-hidden="true">→</span></span></div>
+        </a></li>
+      </ul>
+      <section class="shorts" aria-labelledby="guias-shorts">
+        <p class="kicker">¿Vienes de YouTube?</p>
+        <h2 class="section-title" id="guias-shorts">Guías de los vídeos</h2>
     <ul class="cards" aria-label="Guías de los Shorts">
       <!-- Para añadir otro Short, duplica una tarjeta y usa el mismo título en el vídeo y en esta página. -->
       <li id="alfombra-olfativa">
         <a class="card" href="alfombra-olfativa-perro-mayor.html" aria-labelledby="h-alfombra" aria-describedby="d-alfombra">
-          <img class="media" src="assets/catalogo/alfombra-olfativa-petgens.jpg" alt="" width="1400" height="600">
+          <img class="media" loading="lazy" src="assets/catalogo/alfombra-olfativa-petgens.jpg" alt="" width="1400" height="600">
           <div class="card-body">
             <p class="tag">Olfato y juego</p>
             <h2 id="h-alfombra">Alfombra olfativa</h2>
@@ -72,7 +483,7 @@
       </li>
       <li id="rampa-o-escalones">
         <a class="card" href="rampa-perro-subir-cama.html" aria-labelledby="h-rampa" aria-describedby="d-rampa">
-          <img class="media" src="assets/blog/rampa-cama-portada.jpg" alt="" width="1400" height="600">
+          <img class="media" loading="lazy" src="assets/blog/rampa-cama-portada.jpg" alt="" width="1400" height="600">
           <div class="card-body">
             <p class="tag">Movilidad en casa</p>
             <h2 id="h-rampa">Rampa o escalones</h2>
@@ -82,47 +493,8 @@
         </a>
       </li>
     </ul>
-    <section class="directory" aria-labelledby="por-tipo">
-      <header class="directory-intro">
-        <p class="kicker">Catálogo y guías</p>
-        <h2 id="por-tipo">Por tipo de producto</h2>
-        <p>Busca lo que necesitas. Distinguimos las guías de las fichas del catálogo.</p>
-      </header>
-      <nav class="categories" aria-label="Tipos de producto">
-        <a href="#descanso">Descanso</a>
-        <a href="#movilidad">Movilidad</a>
-        <a href="#higiene">Higiene</a>
-        <a href="#enriquecimiento">Olfato y juego</a>
-        <a href="#articulaciones">Articulaciones</a>
-      </nav>
-      <div class="type-grid">
-        <section class="type" id="descanso" aria-labelledby="tipo-descanso">
-          <h3 id="tipo-descanso">Descanso</h3>
-          <p>Camas, colchones y mantas</p>
-          <ul><li><a href="cama-con-bordes-o-colchon-plano-perro-mayor.html"><span>Camas con bordes y colchones planos</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=feandrea-manta-autocalentable"><span>Mantas autocalentables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
-        </section>
-        <section class="type" id="movilidad" aria-labelledby="tipo-movilidad">
-          <h3 id="tipo-movilidad">Movilidad</h3>
-          <p>Ayudas para casa, coche y paseo</p>
-          <ul><li><a href="rampa-perro-subir-cama.html"><span>Rampas y escalones para la cama</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="escalera-perro-mayor-sofa.html"><span>Escaleras para el sofá</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="rampa-coche-peso-perro.html"><span>Rampas para el coche</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="arnes-soporte-patas-traseras-perro.html"><span>Arneses de soporte</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="perro-mayor-resbala-suelo.html"><span>Calcetines y alfombras antideslizantes</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="carrito-o-silla-de-ruedas-perro-mayor.html"><span>Carritos y sillas de ruedas</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li></ul>
-        </section>
-        <section class="type" id="higiene" aria-labelledby="tipo-higiene">
-          <h3 id="tipo-higiene">Higiene</h3>
-          <p>Bandejas, absorbentes y cuidado de uñas</p>
-          <ul><li><a href="bandeja-sanitaria-pawhut-perros.html"><span>Bandeja con césped PawHut</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="bandeja-cesped-embellbatt-perros.html"><span>Bandeja amplia Embellbatt</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=simple-solution-diaper"><span>Pañales lavables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=faja-lavable-macho"><span>Fajas lavables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=empapador-lavable"><span>Empapadores reutilizables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=petproved-lima-unas"><span>Limas eléctricas de uñas</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
-        </section>
-        <section class="type" id="enriquecimiento" aria-labelledby="tipo-enriquecimiento">
-          <h3 id="tipo-enriquecimiento">Olfato y juego</h3>
-          <p>Actividades de enriquecimiento en casa</p>
-          <ul><li><a href="alfombra-olfativa-perro-mayor.html"><span>Alfombras olfativas</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="juego-estrategia-perro-mayor.html"><span>Juegos de estrategia</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li></ul>
-        </section>
-        <section class="type" id="articulaciones" aria-labelledby="tipo-articulaciones">
-          <h3 id="tipo-articulaciones">Articulaciones</h3>
-          <p>Consulta primero con tu veterinario</p>
-          <ul><li><a href="comparador.html?producto=yumove-senior"><span>Complementos articulares</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
-        </section>
-      </div>
-    </section>
+      </section>
+    </div>
     <footer class="footer">
       <a class="more" href="blog.html">Más guías para perros mayores <span aria-hidden="true">→</span></a>
       <p>Algunas guías contienen enlaces de afiliado. Vida Perruna puede recibir una comisión por compras aptas, sin coste adicional para ti.</p>
