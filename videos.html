@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="Encuentra las guías que aparecen en los Shorts de Vida Perruna: rampas y escalones, alfombras olfativas y más ideas para perros mayores.">
+  <meta name="description" content="Encuentra las guías que aparecen en los Shorts de Vida Perruna: rampas, alfombras olfativas y un índice por tipo de producto: movilidad, descanso, higiene, juego y articulaciones.">
   <link rel="canonical" href="https://vidaperruna.online/videos.html">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -24,6 +24,24 @@
     .footer{margin-top:19px;border-top:1px solid var(--line);padding-top:8px}.more{display:inline-flex;align-items:center;gap:.35em;min-height:44px;font-weight:700;color:var(--accent);text-decoration:none}.footer p{margin:0;color:var(--muted);font-size:.8rem}
     @media(max-width:600px){.cards{grid-template-columns:1fr;gap:11px}.card{grid-template-columns:minmax(74px,25%) 1fr;grid-template-rows:1fr}.media{height:100%;aspect-ratio:auto;min-height:118px}.card-body{padding:10px 11px 11px}.blurb{font-size:.83rem;margin-bottom:6px}.cta{font-size:.82rem}}
     @media(prefers-reduced-motion:reduce){.card{transition:none}}
+
+    .directory{margin-top:30px;border-top:1px solid var(--line);padding-top:23px}
+    .directory-intro h2{margin:0;font-size:clamp(1.55rem,4vw,2.4rem);letter-spacing:-.05em;line-height:1.13}
+    .directory-intro p:last-child{margin:6px 0 0;color:var(--muted)}
+    .categories{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}
+    .categories a{display:inline-flex;align-items:center;min-height:44px;background:var(--sage);border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--accent);font-weight:750;font-size:.81rem;text-decoration:none}
+    .categories a:hover{border-color:var(--accent)}
+    .type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
+    .type{min-width:0;padding:13px 15px 3px;border:1px solid var(--line);border-radius:13px;background:var(--paper);scroll-margin-top:12px}
+    .type:target{border-color:var(--accent)}
+    .type h3{margin:0;font-size:1.17rem;letter-spacing:-.025em}
+    .type p{margin:0 0 4px;font-size:.84rem;color:var(--muted)}
+    .type ul{list-style:none;padding:0;margin:0}
+    .type li:not(:first-child){border-top:1px solid var(--line)}
+    .type a{display:flex;justify-content:space-between;align-items:center;min-height:44px;gap:8px;font-size:.9rem;font-weight:650;text-decoration:none;padding-block:6px}
+    .type a:hover > span{text-decoration:underline}
+    .type a small{white-space:nowrap;color:var(--accent);font-weight:750;font-size:.74rem}
+    @media(max-width:600px){.type-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -64,6 +82,47 @@
         </a>
       </li>
     </ul>
+    <section class="directory" aria-labelledby="por-tipo">
+      <header class="directory-intro">
+        <p class="kicker">Catálogo y guías</p>
+        <h2 id="por-tipo">Por tipo de producto</h2>
+        <p>Busca lo que necesitas. Distinguimos las guías de las fichas del catálogo.</p>
+      </header>
+      <nav class="categories" aria-label="Tipos de producto">
+        <a href="#descanso">Descanso</a>
+        <a href="#movilidad">Movilidad</a>
+        <a href="#higiene">Higiene</a>
+        <a href="#enriquecimiento">Olfato y juego</a>
+        <a href="#articulaciones">Articulaciones</a>
+      </nav>
+      <div class="type-grid">
+        <section class="type" id="descanso" aria-labelledby="tipo-descanso">
+          <h3 id="tipo-descanso">Descanso</h3>
+          <p>Camas, colchones y mantas</p>
+          <ul><li><a href="cama-con-bordes-o-colchon-plano-perro-mayor.html"><span>Camas con bordes y colchones planos</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=feandrea-manta-autocalentable"><span>Mantas autocalentables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
+        </section>
+        <section class="type" id="movilidad" aria-labelledby="tipo-movilidad">
+          <h3 id="tipo-movilidad">Movilidad</h3>
+          <p>Ayudas para casa, coche y paseo</p>
+          <ul><li><a href="rampa-perro-subir-cama.html"><span>Rampas y escalones para la cama</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="escalera-perro-mayor-sofa.html"><span>Escaleras para el sofá</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="rampa-coche-peso-perro.html"><span>Rampas para el coche</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="arnes-soporte-patas-traseras-perro.html"><span>Arneses de soporte</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="perro-mayor-resbala-suelo.html"><span>Calcetines y alfombras antideslizantes</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="carrito-o-silla-de-ruedas-perro-mayor.html"><span>Carritos y sillas de ruedas</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li></ul>
+        </section>
+        <section class="type" id="higiene" aria-labelledby="tipo-higiene">
+          <h3 id="tipo-higiene">Higiene</h3>
+          <p>Bandejas, absorbentes y cuidado de uñas</p>
+          <ul><li><a href="bandeja-sanitaria-pawhut-perros.html"><span>Bandeja con césped PawHut</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="bandeja-cesped-embellbatt-perros.html"><span>Bandeja amplia Embellbatt</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=simple-solution-diaper"><span>Pañales lavables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=faja-lavable-macho"><span>Fajas lavables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=empapador-lavable"><span>Empapadores reutilizables</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li><li><a href="comparador.html?producto=petproved-lima-unas"><span>Limas eléctricas de uñas</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
+        </section>
+        <section class="type" id="enriquecimiento" aria-labelledby="tipo-enriquecimiento">
+          <h3 id="tipo-enriquecimiento">Olfato y juego</h3>
+          <p>Actividades de enriquecimiento en casa</p>
+          <ul><li><a href="alfombra-olfativa-perro-mayor.html"><span>Alfombras olfativas</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li><li><a href="juego-estrategia-perro-mayor.html"><span>Juegos de estrategia</span> <small>Guía<span aria-hidden="true"> →</span></small></a></li></ul>
+        </section>
+        <section class="type" id="articulaciones" aria-labelledby="tipo-articulaciones">
+          <h3 id="tipo-articulaciones">Articulaciones</h3>
+          <p>Consulta primero con tu veterinario</p>
+          <ul><li><a href="comparador.html?producto=yumove-senior"><span>Complementos articulares</span> <small>Ficha<span aria-hidden="true"> →</span></small></a></li></ul>
+        </section>
+      </div>
+    </section>
     <footer class="footer">
       <a class="more" href="blog.html">Más guías para perros mayores <span aria-hidden="true">→</span></a>
       <p>Algunas guías contienen enlaces de afiliado. Vida Perruna puede recibir una comisión por compras aptas, sin coste adicional para ti.</p>
