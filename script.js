@@ -98,25 +98,25 @@ const products = [
     source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B0F8VXZCL7?tag=neuville11-21', rank: 13
   },
   {
-    id: 'carrito-paseo-grande', name: 'Carrito de paseo para perros grandes', category: 'Movilidad', type: 'stroller', asin: '', image: 'assets/catalogo/carrito-paseo-perro-mayor.jpg', affiliateUrl: 'https://link.amazon/B0hrX2xbC',
+    id: 'carrito-paseo-grande', name: 'Carrito de paseo para perros grandes', category: 'Movilidad', type: 'stroller', asin: 'B0G5MHH55P', image: 'assets/catalogo/carrito-paseo-perro-mayor.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0G5MHH55P?tag=neuville11-21',
     summary: 'Carrito plegable para perros medianos y grandes. Comprueba el espacio interior, el límite de carga y las medidas del perro antes de elegir.',
     ideal: 'Perros que disfrutan de salir, pero pueden necesitar descansar durante paseos largos.',
     details: { 'Tipo': 'Carrito de paseo plegable', 'Tamaño': 'Para perros medianos y grandes; verifica las medidas interiores', 'Uso': 'Paseos y salidas', 'A tener en cuenta': 'Comprueba carga máxima, dimensiones, ruedas y accesos en la variante seleccionada.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0hrX2xbC', rank: 15
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0G5MHH55P?tag=neuville11-21', rank: 15
   },
   {
-    id: 'silla-ruedas-ajustable-xl', name: 'Silla de ruedas ajustable 2 ruedas XL', category: 'Movilidad', type: 'wheelchair', asin: '', image: 'assets/catalogo/silla-ruedas-perro.jpg', affiliateUrl: 'https://link.amazon/B02yZ1cT1',
+    id: 'silla-ruedas-ajustable-xl', name: 'Silla de ruedas ajustable 2 ruedas XL', category: 'Movilidad', type: 'wheelchair', asin: 'B0DP21YFCJ', image: 'assets/catalogo/silla-ruedas-perro.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0DP21YFCJ?tag=neuville11-21',
     summary: 'Silla plegable de dos ruedas con apoyo trasero ajustable. Revisa las medidas y la compatibilidad con el perro antes de comprar.',
     ideal: 'Perros que necesitan apoyo en la parte trasera, con valoración previa de su veterinario.',
     details: { 'Tipo': 'Silla de ruedas para mascotas', 'Ruedas': '2', 'Talla': 'XL (según el título de la ficha compartida)', 'Ajuste': 'Ajustable y plegable', 'A tener en cuenta': 'Confirma medidas, peso admitido y ajuste; consulta al veterinario para valorar su uso.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B02yZ1cT1', rank: 16
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0DP21YFCJ?tag=neuville11-21', rank: 16
   },
   {
-    id: 'alfombra-antideslizante-fcsdetail', name: 'Alfombra antideslizante absorbente', category: 'Movilidad', type: 'mat', asin: '', image: 'assets/catalogo/alfombra-antideslizante-fcsdetail.jpg', affiliateUrl: 'https://link.amazon/B0fQZMszr',
+    id: 'alfombra-antideslizante-fcsdetail', name: 'Alfombra antideslizante absorbente', category: 'Movilidad', type: 'mat', asin: 'B0BZCSJB78', image: 'assets/catalogo/alfombra-antideslizante-fcsdetail.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0BZCSJB78?tag=neuville11-21',
     summary: 'Felpudo de microfibra absorbente y lavable a máquina para la entrada, la puerta o el pasillo.',
     ideal: 'Hogares que buscan una superficie con agarre en una zona de paso habitual del perro.',
     details: { 'Material': 'Microfibra absorbente', 'Limpieza': 'Lavable en lavadora según la ficha compartida', 'Uso': 'Entrada, puerta y pasillo', 'A tener en cuenta': 'Comprueba medidas y que la base se agarre bien al tipo de suelo de casa.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0fQZMszr', rank: 17
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0BZCSJB78?tag=neuville11-21', rank: 17
   },
   {
     id: 'petproved-lima-unas', name: 'Lima eléctrica silenciosa para uñas', category: 'Higiene', type: 'nail-grinder', asin: 'B0C2CRCVW7', image: 'assets/catalogo/lima-unas-petproved.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0C2CRCVW7?tag=neuville11-21',
@@ -126,11 +126,11 @@ const products = [
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0C2CRCVW7?tag=neuville11-21', rank: 18
   },
   {
-    id: 'feandrea-manta-autocalentable', name: 'Manta autocalentable lavable 90 × 65 cm', category: 'Descanso', type: 'blanket', asin: '', image: 'assets/catalogo/manta-feandrea-autocalentable.jpg', affiliateUrl: 'https://link.amazon/B07S0g8yJ',
+    id: 'feandrea-manta-autocalentable', name: 'Manta autocalentable lavable 90 × 65 cm', category: 'Descanso', type: 'blanket', asin: 'B0C4GJK6F5', image: 'assets/catalogo/manta-feandrea-autocalentable.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0C4GJK6F5?tag=neuville11-21',
     summary: 'Manta lavable de 90 × 65 cm para perros y gatos, pensada para conservar parte del calor corporal sin conexión eléctrica.',
     ideal: 'Perros que prefieren una superficie mullida y cálida para descansar.',
     details: { 'Medidas': '90 × 65 cm', 'Tipo': 'Manta autocalentable', 'Limpieza': 'Lavable; confirma las instrucciones de la ficha', 'A tener en cuenta': 'Comprueba el tamaño y los cuidados de la variante seleccionada.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B07S0g8yJ', rank: 19
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0C4GJK6F5?tag=neuville11-21', rank: 19
   },
   {
     id: 'alfombra-olfativa-petgens', name: 'Alfombra olfativa grande', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D5YBBL53', image: 'assets/catalogo/alfombra-olfativa-petgens.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0D5YBBL53?tag=neuville11-21',
@@ -200,14 +200,7 @@ function art(type) {
 function amazonProduct(product) {
   const value = product.affiliateUrl || "";
   if (/^https:\/\/www\.amazon\.es\/dp\/[A-Z0-9]{10}\?tag=neuville11-21$/.test(value)) return value;
-  // Preserve only these existing links while their exact Amazon variants are verified.
-  const legacyUrls = {
-    "carrito-paseo-grande": "https://link.amazon/B0hrX2xbC",
-    "silla-ruedas-ajustable-xl": "https://link.amazon/B02yZ1cT1",
-    "alfombra-antideslizante-fcsdetail": "https://link.amazon/B0fQZMszr",
-    "feandrea-manta-autocalentable": "https://link.amazon/B07S0g8yJ"
-  };
-  return value && !product.asin && legacyUrls[product.id] === value ? value : "";
+  return "";
 }
 
 function amazonButton(product, className, arrow = "") {
