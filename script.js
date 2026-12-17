@@ -1,101 +1,101 @@
 const products = [
   {
-    id: 'eheyciga-xl', name: 'Cama ortopédica XL', category: 'Descanso', type: 'bed', asin: 'B0BNLWVPHD', image: 'assets/catalogo/eheyciga-xl.webp', affiliateUrl: 'https://link.amazon/B0dwsSzKx',
+    id: 'eheyciga-xl', name: 'Cama ortopédica XL', category: 'Descanso', type: 'bed', asin: 'B0BNLWVPHD', image: 'assets/catalogo/eheyciga-xl.webp', affiliateUrl: 'https://www.amazon.es/dp/B0BNLWVPHD?tag=neuville11-21',
     summary: 'Cama tipo sofá de 112 × 81 cm con núcleo de espuma reversible y funda extraíble.',
     ideal: 'Perros grandes que agradecen una superficie amplia y un borde donde apoyar la cabeza.',
     details: { 'Medidas': '112 × 81 cm (XL)', 'Tipo': 'Sofá con bordes en tres lados', 'Núcleo': 'Espuma reversible: viscoelástica y perfil tipo huevera', 'Limpieza': 'Funda extraíble y lavable; consultar etiqueta', 'A tener en cuenta': 'Mide al perro estirado y revisa la altura del borde y el acceso.' },
     source: 'Ficha de producto', sourceUrl: 'https://todopetshop.com/productos/cama-eheyciga-sofa-ortopedica-xl', rank: 1
   },
   {
-    id: 'bedsure-l', name: 'Colchón ortopédico L', category: 'Descanso', type: 'mattress', asin: 'B0859YRVFG', image: 'assets/catalogo/bedsure-colchon-l.webp', affiliateUrl: 'https://link.amazon/B0dKBUHLx',
+    id: 'bedsure-l', name: 'Colchón ortopédico L', category: 'Descanso', type: 'mattress', asin: 'B0859YRVFG', image: 'assets/catalogo/bedsure-colchon-l.webp', affiliateUrl: 'https://www.amazon.es/dp/B0859YRVFG?tag=neuville11-21',
     summary: 'Colchón de espuma con superficie de tipo huevera, funda extraíble y base antideslizante.',
     ideal: 'Perros medianos que prefieren una cama de perfil bajo y una superficie abierta. Confirma la variante y la talla.',
     details: { 'Medidas': 'Talla L; confirma variante en Amazon', 'Tipo': 'Colchón plano', 'Núcleo': 'Espuma de perfil tipo huevera', 'Limpieza': 'Funda extraíble; retirar la espuma antes del lavado', 'A tener en cuenta': 'Las fichas pueden agrupar varias tallas y colores.' },
     source: 'Ficha de producto', sourceUrl: 'https://todopetshop.com/productos/bedsure-colchon-ortopedico-l', rank: 2
   },
   {
-    id: 'cozy-kiss-xl', name: 'Cama con bordes XL', category: 'Descanso', type: 'bed', asin: 'B0FR41X6JQ', image: 'assets/catalogo/cozy-kiss-xl-wide.png', affiliateUrl: 'https://link.amazon/B08HH945S',
+    id: 'cozy-kiss-xl', name: 'Cama con bordes XL', category: 'Descanso', type: 'bed', asin: 'B0FR41X6JQ', image: 'assets/catalogo/cozy-kiss-xl-wide.png', affiliateUrl: 'https://www.amazon.es/dp/B0FR41X6JQ?tag=neuville11-21',
     summary: 'Cama de formato XL con bordes elevados. Comprueba en Amazon las medidas, materiales y variante antes de elegir.',
     ideal: 'Perros que suelen apoyar la cabeza en un borde y disponen de espacio suficiente para una cama XL.',
     details: { 'Formato': 'XL (confirma las medidas exactas de la variante)', 'Diseño': 'Superficie de descanso con bordes elevados', 'A tener en cuenta': 'La imagen de Vida Perruna es ilustrativa; confirma la ficha, medidas, limpieza y acceso antes de comprar.' },
-    source: 'Ficha de Amazon', sourceUrl: 'https://link.amazon/B08HH945S', rank: 14
+    source: 'Ficha de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0FR41X6JQ?tag=neuville11-21', rank: 14
   },
   {
-    id: 'trixie-ramp', name: 'Rampa telescópica', category: 'Movilidad', type: 'ramp', asin: 'B08B32YPQH', image: 'assets/catalogo/trixie-rampa.webp', affiliateUrl: 'https://link.amazon/B02ggguTT',
+    id: 'trixie-ramp', name: 'Rampa telescópica', category: 'Movilidad', type: 'ramp', asin: 'B08B32YPQH', image: 'assets/catalogo/trixie-rampa.webp', affiliateUrl: 'https://www.amazon.es/dp/B08B32YPQH?tag=neuville11-21',
     summary: 'Rampa telescópica de aluminio y TPR para facilitar el acceso al coche. Medidas indicadas: 40 × 78–175 cm; 6,8 kg; hasta 90 kg.',
     ideal: 'Perros que pueden caminar por la rampa, pero necesitan evitar el salto al maletero.',
     details: { 'Medidas': '40 × 78–175 cm', 'Peso': '6,8 kg', 'Capacidad indicada': 'Hasta 90 kg', 'Superficie': 'TPR antideslizante', 'A tener en cuenta': 'Mide la altura del maletero; la longitud determina la pendiente.' },
     source: 'Ficha oficial TRIXIE', sourceUrl: 'https://www.trixie.es/Rampa-Telescopica-3-Pasos-aluminio/TPR', rank: 3
   },
   {
-    id: 'petsafe-carelift', name: 'Arnés de soporte integral', category: 'Movilidad', type: 'harness', asin: 'B008EX52NU', image: 'assets/catalogo/petsafe-carelift.webp', affiliateUrl: 'https://link.amazon/B0863CufK',
+    id: 'petsafe-carelift', name: 'Arnés de soporte integral', category: 'Movilidad', type: 'harness', asin: 'B008EX52NU', image: 'assets/catalogo/petsafe-carelift.webp', affiliateUrl: 'https://www.amazon.es/dp/B008EX52NU?tag=neuville11-21',
     summary: 'Arnés de soporte de cuerpo completo con asas y correa de hombro en tallas compatibles.',
     ideal: 'Perros que requieren ayuda para levantarse o desplazarse, siguiendo orientación veterinaria.',
     details: { 'Tipo': 'Soporte de cuerpo completo', 'Ajuste': 'Tallas y modelos distintos', 'Asistencia': 'Asas; algunos modelos incluyen correa de hombro', 'Limpieza': 'Lavable a máquina según fabricante', 'A tener en cuenta': 'Escoge modelo y talla por las medidas del perro; no levantar si le causa dolor.' },
     source: 'Ficha oficial PetSafe', sourceUrl: 'https://support.petsafe.net/product-support/carelift-support-harness/', rank: 4
   },
   {
-    id: 'ruffwear-webmaster', name: 'Arnés con asa de apoyo', category: 'Movilidad', type: 'harness', asin: 'B0B355XMH5', image: 'assets/catalogo/ruffwear-web-master.webp', affiliateUrl: 'https://link.amazon/B0dSLrnfv',
+    id: 'ruffwear-webmaster', name: 'Arnés con asa de apoyo', category: 'Movilidad', type: 'harness', asin: 'B0B355XMH5', image: 'assets/catalogo/ruffwear-web-master.webp', affiliateUrl: 'https://www.amazon.es/dp/B0B355XMH5?tag=neuville11-21',
     summary: 'Arnés ajustable con asa dorsal reforzada y varios puntos de sujeción.',
     ideal: 'Paseos y ayuda ligera en obstáculos para perros que mantienen movilidad. No sustituye a un arnés de elevación.',
     details: { 'Tipo': 'Arnés multiuso de tres correas', 'Ajuste': 'Cuatro puntos; tallas por contorno torácico', 'Asistencia': 'Asa acolchada para apoyo equilibrado', 'Materiales': 'Panel posterior acolchado y transpirable', 'A tener en cuenta': 'No sustituye a un arnés de elevación; ajusta sin rozar.' },
     source: 'Ficha oficial Ruffwear', sourceUrl: 'https://ruffwear.com/products/web-master-harness', rank: 5
   },
   {
-    id: 'yumove-senior', name: 'Complemento articular para perros mayores', category: 'Articulaciones', type: 'supplement', asin: 'B003W5RRGU', image: 'assets/catalogo/yumove-articulaciones.webp', affiliateUrl: 'https://link.amazon/B0cZSXgiZ',
+    id: 'yumove-senior', name: 'Complemento articular para perros mayores', category: 'Articulaciones', type: 'supplement', asin: 'B003W5RRGU', image: 'assets/catalogo/yumove-articulaciones.webp', affiliateUrl: 'https://www.amazon.es/dp/B003W5RRGU?tag=neuville11-21',
     summary: 'Complemento masticable; la fórmula, los ingredientes y la ración dependen de la variante y deben revisarse en la etiqueta.',
     ideal: 'Solo si el veterinario considera que un suplemento es apropiado para ese perro.',
     details: { 'Formato': 'Comprimidos masticables', 'Variantes': 'Adulto, sénior y distintos tamaños de envase', 'Ingredientes': 'Revisa la etiqueta de la variante concreta', 'Ración': 'Según peso e instrucciones del envase', 'A tener en cuenta': 'Consulta al veterinario por medicación, dieta y situación clínica.' },
     source: 'Web oficial YuMOVE', sourceUrl: 'https://es.yumove.com/', rank: 6
   },
   {
-    id: 'simple-solution-diaper', name: 'Pañal lavable para perras', category: 'Higiene', type: 'diaper', asin: 'B0009YUDTU', image: 'assets/catalogo/simple-solution-panal.webp', affiliateUrl: 'https://link.amazon/B03GmTIAi',
+    id: 'simple-solution-diaper', name: 'Pañal lavable para perras', category: 'Higiene', type: 'diaper', asin: 'B0009YUDTU', image: 'assets/catalogo/simple-solution-panal.webp', affiliateUrl: 'https://www.amazon.es/dp/B0009YUDTU?tag=neuville11-21',
     summary: 'Pañal reutilizable para perras con forro absorbente y ajuste regulable.',
     ideal: 'Gestión de escapes ocasionales cuando la causa ya se ha valorado con el veterinario.',
     details: { 'Tipo': 'Pañal lavable para perras', 'Tallas': 'Varias; mide la cintura junto a las patas traseras', 'Cierre': 'Bandas ajustables', 'Limpieza': 'Lavable; seguir indicaciones del fabricante', 'A tener en cuenta': 'Cambiarlo con frecuencia y mantener la piel limpia y seca.' },
     source: 'Ficha oficial Simple Solution', sourceUrl: 'https://simplesolution.com/products/washable-female-dog-diaper', rank: 7
   },
   {
-    id: 'feandrea-escalera-espuma', name: 'Escalera de espuma', category: 'Movilidad', type: 'ramp', asin: 'B0GYZGBT6R', image: 'assets/catalogo/feandrea-escalera-espuma.webp', affiliateUrl: 'https://link.amazon/A066UzRe0',
+    id: 'feandrea-escalera-espuma', name: 'Escalera de espuma', category: 'Movilidad', type: 'ramp', asin: 'B0GYZGBT6R', image: 'assets/catalogo/feandrea-escalera-espuma.webp', affiliateUrl: 'https://www.amazon.es/dp/B0GYZGBT6R?tag=neuville11-21',
     summary: 'Escalera acolchada para sofá o cama, con funda extraíble y base antideslizante. Confirma la altura y la variante antes de elegir.',
     ideal: 'Perros pequeños o medianos que todavía pueden subir escalones bajos; la pendiente y altura deben ser adecuadas para el perro.',
     details: { 'Tipo': 'Escalera acolchada', 'Funda': 'Extraíble', 'Base': 'Antideslizante', 'A tener en cuenta': 'Mide la altura del mueble y comprueba en Amazon las medidas y el número de peldaños de la variante.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/A066UzRe0', rank: 8
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B0GYZGBT6R?tag=neuville11-21', rank: 8
   },
   {
-    id: 'trixie-escalera-plegable', name: 'Escalera plegable de 3 peldaños', category: 'Movilidad', type: 'ramp', asin: 'B07D5VWMQF', image: 'assets/catalogo/trixie-escalera-plegable.webp', affiliateUrl: 'https://link.amazon/B01OPw0qj',
+    id: 'trixie-escalera-plegable', name: 'Escalera plegable de 3 peldaños', category: 'Movilidad', type: 'ramp', asin: 'B07D5VWMQF', image: 'assets/catalogo/trixie-escalera-plegable.webp', affiliateUrl: 'https://www.amazon.es/dp/B07D5VWMQF?tag=neuville11-21',
     summary: 'Escalera rígida plegable de tres peldaños con superficie antideslizante. Comprueba medidas, carga máxima y compatibilidad.',
     ideal: 'Perros pequeños o medianos que necesitan peldaños para acceder a una superficie elevada.',
     details: { 'Tipo': 'Escalera rígida plegable', 'Peldaños': '3', 'Superficie': 'Antideslizante', 'A tener en cuenta': 'Comprueba dimensiones y peso máximo admitido para la variante concreta.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B01OPw0qj', rank: 9
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B07D5VWMQF?tag=neuville11-21', rank: 9
   },
   {
-    id: 'genia-soporte-trasero', name: 'Arnés de soporte trasero talla L', category: 'Movilidad', type: 'harness', asin: 'B00T25450U', image: 'assets/catalogo/genia-soporte-trasero.webp', affiliateUrl: 'https://link.amazon/B0eZEVLBa',
+    id: 'genia-soporte-trasero', name: 'Arnés de soporte trasero talla L', category: 'Movilidad', type: 'harness', asin: 'B00T25450U', image: 'assets/catalogo/genia-soporte-trasero.webp', affiliateUrl: 'https://www.amazon.es/dp/B00T25450U?tag=neuville11-21',
     summary: 'Soporte para ayudar a sostener la parte trasera del perro; la variante del catálogo corresponde a la talla L.',
     ideal: 'Perros que necesitan apoyo en las patas traseras. Consulta al veterinario para valorar uso y ajuste.',
     details: { 'Tipo': 'Soporte trasero', 'Talla': 'L (variante indicada en el catálogo)', 'A tener en cuenta': 'Comprueba contorno y ajuste antes de comprar; el veterinario puede orientar sobre el uso.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B0eZEVLBa', rank: 10
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B00T25450U?tag=neuville11-21', rank: 10
   },
   {
-    id: 'calcetines-antideslizantes', name: 'Calcetines antideslizantes', category: 'Movilidad', type: 'harness', asin: 'B0BNMVS45Y', image: 'assets/catalogo/calcetines-antideslizantes.webp', affiliateUrl: 'https://link.amazon/B0hE9lnxE',
+    id: 'calcetines-antideslizantes', name: 'Calcetines antideslizantes', category: 'Movilidad', type: 'harness', asin: 'B0BNMVS45Y', image: 'assets/catalogo/calcetines-antideslizantes.webp', affiliateUrl: 'https://www.amazon.es/dp/B0BNMVS45Y?tag=neuville11-21',
     summary: 'Calcetines con agarre en la suela y correas de ajuste. Revisa la tabla de tallas; algunos perros no los toleran.',
     ideal: 'Perros que resbalan en suelos lisos; comprueba el agarre y el ajuste.',
     details: { 'Sujeción': 'Correas de ajuste', 'Agarre': 'Suela antideslizante', 'Tallas': 'Consulta la tabla del producto', 'A tener en cuenta': 'Vigila la comodidad y retíralos si el perro intenta quitárselos o camina peor.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B0hE9lnxE', rank: 11
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B0BNMVS45Y?tag=neuville11-21', rank: 11
   },
   {
-    id: 'empapador-lavable', name: 'Empapador lavable antideslizante', category: 'Higiene', type: 'bed', asin: 'B0G4W273Z9', image: 'assets/catalogo/empapador-lavable.webp', affiliateUrl: 'https://link.amazon/B0gviHm4c',
+    id: 'empapador-lavable', name: 'Empapador lavable antideslizante', category: 'Higiene', type: 'bed', asin: 'B0G4W273Z9', image: 'assets/catalogo/empapador-lavable.webp', affiliateUrl: 'https://www.amazon.es/dp/B0G4W273Z9?tag=neuville11-21',
     summary: 'Protector reutilizable y lavable para cama, transportín o zona de descanso. Comprueba medidas, absorción y base antideslizante.',
     ideal: 'Para proteger superficies ante escapes o durante la recuperación; los cambios en la continencia deben consultarse con el veterinario.',
     details: { 'Tipo': 'Protector reutilizable y lavable', 'Uso': 'Cama, transportín o zona de descanso', 'A tener en cuenta': 'Confirma tamaño y capacidad de absorción de la variante seleccionada.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B0gviHm4c', rank: 12
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B0G4W273Z9?tag=neuville11-21', rank: 12
   },
   {
-    id: 'faja-lavable-macho', name: 'Faja lavable para perro macho', category: 'Higiene', type: 'diaper', asin: 'B0F8VXZCL7', image: 'assets/catalogo/faja-lavable-macho.webp', affiliateUrl: 'https://link.amazon/B063HS57s',
+    id: 'faja-lavable-macho', name: 'Faja lavable para perro macho', category: 'Higiene', type: 'diaper', asin: 'B0F8VXZCL7', image: 'assets/catalogo/faja-lavable-macho.webp', affiliateUrl: 'https://www.amazon.es/dp/B0F8VXZCL7?tag=neuville11-21',
     summary: 'Banda absorbente reutilizable para perros machos. Comprueba el contorno, el ajuste y las instrucciones de lavado.',
     ideal: 'Para gestionar escapes puntuales después de valorar la causa con el veterinario; no sustituye paseos ni atención clínica.',
     details: { 'Tipo': 'Faja absorbente reutilizable', 'Ajuste': 'Mide el contorno antes de elegir talla', 'Limpieza': 'Sigue las instrucciones de lavado', 'A tener en cuenta': 'Mantén la piel limpia y seca y consulta al veterinario por cambios en la continencia.' },
-    source: 'Catálogo Vida Perruna', sourceUrl: 'https://link.amazon/B063HS57s', rank: 13
+    source: 'Catálogo Vida Perruna', sourceUrl: 'https://www.amazon.es/dp/B0F8VXZCL7?tag=neuville11-21', rank: 13
   },
   {
     id: 'carrito-paseo-grande', name: 'Carrito de paseo para perros grandes', category: 'Movilidad', type: 'stroller', asin: '', image: 'assets/catalogo/carrito-paseo-perro-mayor.jpg', affiliateUrl: 'https://link.amazon/B0hrX2xbC',
@@ -133,39 +133,39 @@ const products = [
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B07S0g8yJ', rank: 19
   },
   {
-    id: 'alfombra-olfativa-petgens', name: 'Alfombra olfativa grande', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D5YBBL53', image: 'assets/catalogo/alfombra-olfativa-petgens.jpg', affiliateUrl: 'https://link.amazon/B09vBIZjT',
+    id: 'alfombra-olfativa-petgens', name: 'Alfombra olfativa grande', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D5YBBL53', image: 'assets/catalogo/alfombra-olfativa-petgens.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0D5YBBL53?tag=neuville11-21',
     summary: 'Alfombra olfativa de 64,5 × 43 cm con nueve zonas para esconder comida o premios; plegable y lavable según la ficha consultada.',
     ideal: 'Perros que pueden disfrutar buscando parte de su ración en casa, con una actividad tranquila y supervisada.',
     details: { 'Medidas': '64,5 × 43 cm (según ficha)', 'Diseño': 'Nueve zonas de búsqueda', 'Limpieza': 'Lavable; confirma las instrucciones de la variante', 'Uso': 'Esconde parte de su ración diaria', 'A tener en cuenta': 'Supervisa el juego y retírala si el perro intenta morder o arrancar la tela.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B09vBIZjT', rank: 20
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0D5YBBL53?tag=neuville11-21', rank: 20
   },
   {
-    id: 'juego-estrategia-trixie', name: 'Juego de estrategia para perros', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B076BMCMB1', image: 'assets/catalogo/juego-estrategia-trixie.jpg', affiliateUrl: 'https://link.amazon/B0a9gQYUx',
+    id: 'juego-estrategia-trixie', name: 'Juego de estrategia para perros', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B076BMCMB1', image: 'assets/catalogo/juego-estrategia-trixie.jpg', affiliateUrl: 'https://www.amazon.es/dp/B076BMCMB1?tag=neuville11-21',
     summary: 'Tablero de estrategia de 50 × 34 cm con compartimentos para esconder premios y varios niveles de dificultad indicados por la marca.',
     ideal: 'Perros que disfrutan resolviendo juegos de olfato sencillos dentro de casa.',
     details: { 'Medidas': '50 × 34 cm', 'Tipo': 'Tablero de estrategia', 'Dificultad': 'Varios niveles indicados por la marca', 'Uso': 'Esconde premios en los compartimentos', 'A tener en cuenta': 'Empieza con el nivel fácil y vigila que no mastique las piezas.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0a9gQYUx', rank: 21
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B076BMCMB1?tag=neuville11-21', rank: 21
   },
   {
-    id: 'alfombra-olfativa-mxtimwan', name: 'Alfombra olfativa plegable', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D1Y1K3HZ', image: 'assets/catalogo/alfombra-olfativa-mxtimwan.jpg', affiliateUrl: 'https://link.amazon/B02fzFrJE',
+    id: 'alfombra-olfativa-mxtimwan', name: 'Alfombra olfativa plegable', category: 'Enriquecimiento', type: 'snuffle-mat', asin: 'B0D1Y1K3HZ', image: 'assets/catalogo/alfombra-olfativa-mxtimwan.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0D1Y1K3HZ?tag=neuville11-21',
     summary: 'Alfombra de búsqueda con varias capas de tela, plegable y con un elemento sonoro según la ficha consultada.',
     ideal: 'Perros que prefieren encontrar comida usando el hocico y toleran bien los juguetes con sonido.',
     details: { 'Tipo': 'Alfombra olfativa plegable', 'Diseño': 'Varias capas y escondites', 'Limpieza': 'Consulta las instrucciones de lavado de la ficha', 'A tener en cuenta': 'El sonido puede no gustar a perros sensibles; supervisa el uso y retírala si la muerde.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B02fzFrJE', rank: 22
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0D1Y1K3HZ?tag=neuville11-21', rank: 22
   },
   {
-    id: 'pawhut-bandeja-cesped', name: 'Bandeja sanitaria con césped 76 × 50,5 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0GWLN4QTP', image: 'assets/catalogo/pawhut-bandeja-escena-ia.jpg', affiliateUrl: 'https://link.amazon/B06dmcMUs',
+    id: 'pawhut-bandeja-cesped', name: 'Bandeja sanitaria con césped 76 × 50,5 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0GWLN4QTP', image: 'assets/catalogo/pawhut-bandeja-escena-ia.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0GWLN4QTP?tag=neuville11-21',
     summary: 'Bandeja de tres capas con césped artificial, rejilla de drenaje y base recogedora. La ficha indica 76 × 50,5 × 3,5 cm; confirma la variante antes de comprar.',
     ideal: 'Hogares que necesitan una zona interior o de balcón para las necesidades del perro; es un complemento, no un sustituto de los paseos.',
     details: { 'Formato': 'Bandeja sanitaria de tres capas', 'Medidas indicadas': '76 × 50,5 × 3,5 cm', 'Superficie': 'Césped artificial', 'Drenaje': 'Rejilla y base recogedora', 'Uso': 'Interior o exterior protegido; confirmar variante', 'A tener en cuenta': 'Enseñanza gradual y limpieza frecuente. Si aparecen cambios de continencia, consulta al veterinario.' },
-    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://link.amazon/B06dmcMUs', rank: 23
+    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://www.amazon.es/dp/B0GWLN4QTP?tag=neuville11-21', rank: 23
   },
   {
-    id: 'embellbatt-bandeja-cesped', name: 'Bandeja sanitaria amplia con césped 60 × 90 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0C33986P9', image: 'assets/catalogo/embellbatt-bandeja-escena-ia.jpg', affiliateUrl: 'https://link.amazon/B0eutMduA',
+    id: 'embellbatt-bandeja-cesped', name: 'Bandeja sanitaria amplia con césped 60 × 90 cm', category: 'Higiene', type: 'toilet-tray', asin: 'B0C33986P9', image: 'assets/catalogo/embellbatt-bandeja-escena-ia.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0C33986P9?tag=neuville11-21',
     summary: 'Sistema amplio de césped artificial con bandeja y capas de drenaje reutilizables. La ficha indica aproximadamente 60 × 90 cm; comprueba el contenido exacto y el montaje de la variante.',
     ideal: 'Perros que necesitan más superficie y hogares con espacio para colocar y limpiar una bandeja grande.',
     details: { 'Formato': 'Bandeja amplia con césped artificial y capas de drenaje', 'Medidas indicadas': 'Aproximadamente 60 × 90 cm', 'Peso indicado': 'Aproximadamente 2,5 kg', 'Uso': 'Interior o exterior; confirma las condiciones de la variante', 'A tener en cuenta': 'Requiere espacio y rutina de limpieza. No sustituye paseos; consulta al veterinario ante cambios de continencia.' },
-    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://link.amazon/B0eutMduA', rank: 24
+    source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://www.amazon.es/dp/B0C33986P9?tag=neuville11-21', rank: 24
   }
 ];
 
@@ -198,7 +198,22 @@ function art(type) {
 }
 
 function amazonProduct(product) {
-  return product.affiliateUrl || `https://www.amazon.es/dp/${product.asin}`;
+  const value = product.affiliateUrl || "";
+  if (/^https:\/\/www\.amazon\.es\/dp\/[A-Z0-9]{10}\?tag=neuville11-21$/.test(value)) return value;
+  // Preserve only these existing links while their exact Amazon variants are verified.
+  const legacyUrls = {
+    "carrito-paseo-grande": "https://link.amazon/B0hrX2xbC",
+    "silla-ruedas-ajustable-xl": "https://link.amazon/B02yZ1cT1",
+    "alfombra-antideslizante-fcsdetail": "https://link.amazon/B0fQZMszr",
+    "petproved-lima-unas": "https://link.amazon/B09HyTt2x",
+    "feandrea-manta-autocalentable": "https://link.amazon/B07S0g8yJ"
+  };
+  return value && !product.asin && legacyUrls[product.id] === value ? value : "";
+}
+
+function amazonButton(product, className, arrow = "") {
+  const href = amazonProduct(product);
+  return href ? `<small class="affiliate-disclosure">Enlace de afiliado</small><a class="${className}" href="${href}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon${arrow}</a>` : "";
 }
 
 function productPhotoAlt(product) {
@@ -230,7 +245,7 @@ function renderProducts() {
   const visibleProducts = products.filter(product => currentFilter === 'Todos' || product.category === currentFilter);
   grid.innerHTML = visibleProducts.map((product, index) => `<article class="product-card" style="--delay:${index * 35}ms">
     <div class="product-art"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${['pawhut-bandeja-cesped','embellbatt-bandeja-cesped'].includes(product.id) ? 'object-fit:cover;object-position:center;padding:0' : product.id === 'cozy-kiss-xl' ? 'width:100%;height:100%;object-fit:contain;object-position:center;padding:0;transform:none' : ''}" loading="lazy" decoding="async"></div>
-    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="product-link product-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon</a></div>
+    <div class="product-info"><h3>${product.name}</h3><p class="product-summary">${product.summary}</p>${amazonButton(product, "product-link product-button")}</div>
   </article>`).join('');
 }
 
@@ -255,7 +270,7 @@ function renderComparison() {
   };
 
   comparisonOutput.className = 'comparison-results';
-  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p><small class="affiliate-disclosure">Enlace de afiliado</small><a class="amazon-button" href="${amazonProduct(product)}" target="_blank" rel="sponsored nofollow noopener noreferrer">Ver en Amazon <span>↗</span></a><button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
+  comparisonOutput.innerHTML = `<div class="comparison-products-wrap"><div class="comparison-products" style="--compare-columns:${chosen.length}">${chosen.map(product => `<article class="comparison-product"><div class="comparison-product-image"><img class="product-photo" src="${product.image}" alt="${productPhotoAlt(product)}" style="${product.id === 'cozy-kiss-xl' ? 'object-fit:cover;object-position:center;padding:0;transform:scale(1.12)' : ''}" loading="lazy" decoding="async"></div><div class="comparison-product-info"><span class="table-category">${product.category}</span><h3>${product.name}</h3><p class="compare-price">${currentPrice(product)}</p>${amazonButton(product, "amazon-button", " <span>↗</span>")}<button class="remove-product" type="button" data-remove-product="${product.id}" aria-label="Quitar ${product.name} de la comparación">Quitar</button></div></article>`).join('')}</div></div><div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th scope="col">Características</th>${chosen.map(product => `<th scope="col"><span class="table-category">${product.category}</span><b>${product.name}</b></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr><th scope="row">${row}</th>${chosen.map(product => `<td>${valueFor(product, row)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="comparison-footnote">Comprueba en Amazon la talla, la variante, el precio y la disponibilidad. Para productos de movilidad o suplementos, consulta al veterinario cuando sea necesario.</p>`;
 }
 
 function renderPicker() {
