@@ -119,11 +119,11 @@ const products = [
     source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B0fQZMszr', rank: 17
   },
   {
-    id: 'petproved-lima-unas', name: 'Lima eléctrica silenciosa para uñas', category: 'Higiene', type: 'nail-grinder', asin: '', image: 'assets/catalogo/lima-unas-petproved.jpg', affiliateUrl: 'https://link.amazon/B09HyTt2x',
+    id: 'petproved-lima-unas', name: 'Lima eléctrica silenciosa para uñas', category: 'Higiene', type: 'nail-grinder', asin: 'B0C2CRCVW7', image: 'assets/catalogo/lima-unas-petproved.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0C2CRCVW7?tag=neuville11-21',
     summary: 'Lima eléctrica recargable de bajo ruido para el cuidado de las uñas. Introduce el aparato poco a poco si el perro es sensible al sonido o la vibración.',
     ideal: 'Personas que prefieren limar las uñas de forma gradual y pueden hacerlo sin estresar al perro.',
     details: { 'Tipo': 'Lima eléctrica para uñas', 'Color': 'Púrpura', 'Uso': 'Limado gradual', 'A tener en cuenta': 'Sigue las instrucciones del fabricante y detente si el perro muestra incomodidad.' },
-    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://link.amazon/B09HyTt2x', rank: 18
+    source: 'Ficha vinculada de Amazon', sourceUrl: 'https://www.amazon.es/dp/B0C2CRCVW7?tag=neuville11-21', rank: 18
   },
   {
     id: 'feandrea-manta-autocalentable', name: 'Manta autocalentable lavable 90 × 65 cm', category: 'Descanso', type: 'blanket', asin: '', image: 'assets/catalogo/manta-feandrea-autocalentable.jpg', affiliateUrl: 'https://link.amazon/B07S0g8yJ',
@@ -205,7 +205,6 @@ function amazonProduct(product) {
     "carrito-paseo-grande": "https://link.amazon/B0hrX2xbC",
     "silla-ruedas-ajustable-xl": "https://link.amazon/B02yZ1cT1",
     "alfombra-antideslizante-fcsdetail": "https://link.amazon/B0fQZMszr",
-    "petproved-lima-unas": "https://link.amazon/B09HyTt2x",
     "feandrea-manta-autocalentable": "https://link.amazon/B07S0g8yJ"
   };
   return value && !product.asin && legacyUrls[product.id] === value ? value : "";
