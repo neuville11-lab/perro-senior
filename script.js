@@ -166,6 +166,13 @@ const products = [
     ideal: 'Perros que necesitan más superficie y hogares con espacio para colocar y limpiar una bandeja grande.',
     details: { 'Formato': 'Bandeja amplia con césped artificial y capas de drenaje', 'Medidas indicadas': 'Aproximadamente 60 × 90 cm', 'Peso indicado': 'Aproximadamente 2,5 kg', 'Uso': 'Interior o exterior; confirma las condiciones de la variante', 'A tener en cuenta': 'Requiere espacio y rutina de limpieza. No sustituye paseos; consulta al veterinario ante cambios de continencia.' },
     source: 'Ficha de Amazon compartida por el usuario', sourceUrl: 'https://www.amazon.es/dp/B0C33986P9?tag=neuville11-21', rank: 24
+  },
+  {
+    id: 'trixie-bebedero-viaje', name: 'Bebedero de viaje TRIXIE 500 ml', category: 'Movilidad', type: 'travel-bowl', asin: 'B0009585TO', image: 'assets/catalogo/bebedero-viaje-escena.jpg', affiliateUrl: 'https://www.amazon.es/dp/B0009585TO?tag=neuville11-21',
+    summary: 'Botella de plástico con cuenco desplegable de 500 ml para llevar agua en las salidas. Modelo 2461; imagen ilustrativa.',
+    ideal: 'Paseos y viajes en los que conviene llevar agua potable y ofrecerla en las pausas.',
+    details: { 'Capacidad': '500 ml', 'Material': 'Plástico', 'Formato': 'Botella con cuenco desplegable', 'A tener en cuenta': 'Lleva agua de reserva según la salida; comprueba el cierre y si el hocico entra cómodamente.' },
+    source: 'Ficha oficial TRIXIE 2461', sourceUrl: 'https://www.trixie.de/es/mundo-de-productos/perro/comederos-bebederos/bebederos-y-cuencos-de-viaje/botella-bebedero-de-viaje-1001435603-1001441479?cHash=3afacdfef6ca2c734539a07a2831f8a0&itemNo=2459', rank: 25
   }
 ];
 
