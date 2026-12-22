@@ -173,6 +173,12 @@ const products = [
     ideal: 'Paseos y viajes en los que conviene llevar agua potable y ofrecerla en las pausas.',
     details: { 'Capacidad': '500 ml', 'Material': 'Plástico', 'Formato': 'Botella con cuenco desplegable', 'A tener en cuenta': 'Lleva agua de reserva según la salida; comprueba el cierre y si el hocico entra cómodamente.' },
     source: 'Ficha oficial TRIXIE 2461', sourceUrl: 'https://www.trixie.de/es/mundo-de-productos/perro/comederos-bebederos/bebederos-y-cuencos-de-viaje/botella-bebedero-de-viaje-1001435603-1001441479?cHash=3afacdfef6ca2c734539a07a2831f8a0&itemNo=2459', rank: 25
+  },
+  {
+    id: 'kong-senior', name: 'KONG Senior morado · talla M', category: 'Enriquecimiento', type: 'stuffable-toy', asin: 'B000S6O49O', image: 'assets/catalogo/kong-juego-escena.jpg', affiliateUrl: 'https://www.amazon.es/dp/B000S6O49O?tag=neuville11-21',
+    summary: 'Juguete rellenable de goma blanda, KONG Senior modelo KN2 talla M; imagen ilustrativa.', ideal: 'Mordedores suaves con interés por sacar alimento de un juguete.',
+    details: {'Talla': 'M (KN2)', 'Material': 'Goma blanda', 'Uso': 'Rellenable', 'A tener en cuenta': 'Supervisar el juego y elegir en función de mordida y tamaño.'},
+    source: 'Ficha oficial KONG Senior', sourceUrl: 'https://www.kongcompany.com/kong-senior/', rank: 26
   }
 ];
 
